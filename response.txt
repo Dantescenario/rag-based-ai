@@ -1,0 +1,4 @@
+Lecture: 6 (Python)
+Timestamp: 00:00:00 - 00:01:32
+
+It's from "Lecture 6 (Python)". According to the context, Python is taught in this lecture as part of the transition away from C, with the goal of teaching students how to appreciate and understand how programming languages work. The instructor notes that after completing CS50, students will have a taste of one or two other programming languages, but Python is specifically mentioned as being taught in this week's lecture.

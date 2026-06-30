@@ -1,0 +1,2076 @@
+[0.00 - 20.08]  this week.
+[60.00 - 66.88] gga
+[67.36 - 74.16]  i
+[74.24 - 77.94]  oh
+[78.56 - 83.86]  i
+[113.86 - 124.50]  All right.
+[124.50 - 126.52]  This is...
+[126.52 - 135.62]  This is CS50 Harvard University's Introduction to the Intellectual Enterprises of Computer
+[135.62 - 137.46]  Science and the Arts of Programming.
+[137.46 - 139.58]  My name is David Mehlinn, and this is weak zero.
+[139.58 - 143.40]  And by the end of today you'll know not only with these light bulbs here, Spell, but
+[143.40 - 144.24]  so much more.
+[144.24 - 146.52]  But why don't we start first with the elephant
+[146.52 - 148.56]  or the elephant in the room?
+[148.56 - 150.12]  That is artificial intelligence,
+[150.12 - 152.40]  which is seemingly everywhere over the past few years.
+[152.40 - 154.80]  And it's been said that it's going to change programming.
+[154.80 - 156.20]  And that's absolutely the case.
+[156.20 - 158.48]  It's been that way actually for the past several years
+[158.48 - 160.60]  is only going to be the case all the more.
+[160.60 - 162.72]  But this is an incredibly exciting time.
+[162.72 - 164.76]  This is actually a good thing I do think,
+[164.76 - 167.96]  and so far as now is using AI in any number of forms,
+[167.96 - 170.88]  you can ask the computer to help solve some problem for you.
+[170.88 - 173.16]  You can find some bug or mistake in your code.
+[173.16 - 176.04]  Better still increasingly, you can tell the AI
+[176.04 - 178.92]  what additional features you want to add to your software.
+[178.92 - 181.24]  And this is huge, because even in industry for years,
+[181.24 - 183.52]  humans have been programming in some form for decades,
+[183.52 - 185.96]  building products and solutions to problems.
+[185.96 - 188.16]  The reality is that you and I, as humans,
+[188.16 - 189.68]  have long been the bottleneck.
+[189.68 - 191.32]  There's only so many hours in the day.
+[191.32 - 193.12]  There's only so many people on your team
+[193.12 - 194.08]  or in your company.
+[194.08 - 197.08]  And there's so many more bugs that you want to solve.
+[197.08 - 199.40]  And so many more features that you want to implement.
+[199.40 - 201.24]  But at the same time, you still really
+[201.24 - 203.28]  need to understand the fundamentals.
+[203.28 - 205.48]  And indeed, a class like this, CS50,
+[205.48 - 207.64]  has never been about teaching you how to program.
+[207.64 - 209.32]  Like that's actually one of the side effects
+[209.32 - 210.44]  of taking a class like this.
+[210.44 - 213.04]  But the overarching goal is to teach you how to think,
+[213.04 - 215.36]  how to take input and produce correct output,
+[215.36 - 217.60]  and how to master these and other tools.
+[217.60 - 220.48]  And so by the end of the semester, not only will you
+[220.48 - 222.96]  be acquainted with languages like Scratch, which
+[222.96 - 224.96]  we'll touch on today if you've not seen it already,
+[224.96 - 229.64]  languages like C and Python and SQL, HTML, CSS, and JavaScript,
+[229.64 - 232.48]  you'll be able to teach yourself new things ultimately.
+[232.48 - 235.28]  And ultimately, be able to tell computers increasingly
+[235.28 - 237.76]  what it is you want it to do, but you'll still
+[237.76 - 239.52]  be in the driver's seat, so to speak.
+[239.52 - 240.48]  You'll be the pilot.
+[240.48 - 241.24]  You'll be the conductor.
+[241.24 - 242.80]  Whatever your preferred metaphor is.
+[242.80 - 245.72]  And that's what I think is so empowering still about learning
+[245.72 - 248.04]  and introductory material, foundational material,
+[248.04 - 250.04]  because you'll know what you're ultimately talking about
+[250.04 - 251.72]  and what you can, in fact, solve.
+[251.72 - 252.84]  We've been through this before.
+[252.84 - 255.24]  When Calculus came out, it's still valuable.
+[255.24 - 256.72]  I dare say all these years later to still
+[256.72 - 259.36]  know how to do addition and subtraction and whatnot.
+[259.36 - 261.52]  And yet I think back on some of my own math classes,
+[261.52 - 263.56]  I remember learning so many darn ways
+[263.56 - 266.36]  in college how to take derivatives and intervals.
+[266.36 - 269.20]  And after the six process of that, I sort of realized,
+[269.20 - 269.80]  OK, I get it.
+[269.80 - 270.56]  I get the idea.
+[270.56 - 272.32]  Do I really need to know this many ways?
+[272.32 - 274.88]  And here, too, with AI and with code,
+[274.88 - 279.40]  can you increasingly master the ideas and then lean on a copilot
+[279.40 - 282.40]  assistant to actually help you solve those same problems?
+[282.40 - 284.08]  So let's do some of this ourselves here.
+[284.08 - 286.24]  In fact, just to give you a teaser of what
+[286.24 - 288.80]  you'll be able to do yourselves before long,
+[288.80 - 291.04]  let me go ahead and open up a little something called
+[291.04 - 294.16]  Visual Studio Code, aka VS Code for short.
+[294.16 - 297.04]  This is popular, largely open source or free software
+[297.04 - 300.12]  that's used by real world people in industry to write code.
+[300.12 - 301.44]  And it's essentially a text editor,
+[301.44 - 303.64]  similar to notepad, if you're familiar with that,
+[303.64 - 305.56]  or texted it, kind of like Google Docs,
+[305.56 - 308.12]  but no bold facing and underlining and things like that
+[308.12 - 310.16]  that you'd find in word processing programs.
+[310.16 - 312.12]  And this is CS50's version thereof.
+[312.12 - 314.52]  We're going to introduce you to this all the more next week.
+[314.52 - 317.36]  But for now, let's just give you a taste of what you can do
+[317.36 - 318.72]  with an environment like this.
+[318.72 - 321.12]  So I'm going to switch over to this program
+[321.12 - 323.04]  already running VS Code.
+[323.04 - 325.24]  And in this bottom of the screen,
+[325.24 - 326.84]  you're going to see a so-called terminal window.
+[326.84 - 328.04]  Again, more on that next week.
+[328.04 - 330.32]  But it's in this terminal window that I can write commands
+[330.32 - 332.52]  that tells the computer what I want it to do.
+[332.52 - 335.28]  For instance, let's suppose, just for the sake of discussion,
+[335.28 - 339.36]  that I want to make my own chatbot, not chatGPT or Gemini
+[339.36 - 341.88]  and Cloud, like let's make our own in some sense.
+[341.88 - 345.20]  So I'm going to code up a program called chat.py.
+[345.20 - 348.60]  And you might be familiar that I'm using a language here,
+[348.60 - 350.40]  dotpy is that's just called Python.
+[350.40 - 352.32]  And if unfamiliar, you're in good company.
+[352.32 - 354.04]  You'll learn that too within a few weeks.
+[354.04 - 356.28]  And at the top of the file here, I can write my code.
+[356.28 - 360.16]  And at the bottom of the window here, I can run my code.
+[360.16 - 363.44]  So here's how relatively easy it is nowadays
+[363.44 - 367.40]  to write even your own chatbot using the AI technologies
+[367.40 - 368.52]  that we already have.
+[368.52 - 372.24]  I'm going to go ahead and type a command like import.
+[372.24 - 374.00]  I'm going to go ahead and type the following.
+[374.00 - 377.36]  From openAI, import, openAI.
+[377.36 - 379.00]  And we'll learn what this means ultimately.
+[379.00 - 381.24]  But what I'm going to do is write my own program
+[381.24 - 386.20]  on top of an API application programming interface
+[386.20 - 388.84]  that someone else provides, a big company called OpenAI.
+[388.84 - 390.76]  And they're providing features and functionality
+[390.76 - 393.00]  that now I can write code against.
+[393.00 - 394.84]  I'm going to create a so-called client, which
+[394.84 - 397.68]  is to say a program of my own that's
+[397.68 - 400.44]  going to use this OpenAI software.
+[400.44 - 403.96]  And then I'm going to go ahead and ask this software for a response.
+[403.96 - 409.28]  And I'm going to set that equal to client.responses.create,
+[409.28 - 410.56]  whatever all that means.
+[410.56 - 412.04]  And then inside of these parentheses,
+[412.04 - 413.76]  I'm going to say the following.
+[413.76 - 416.80]  The input I want to give to this underlying API
+[416.80 - 422.16]  is, quote unquote, something like, in one sentence, what is CS50?
+[422.16 - 424.36]  Much like I would ask, chatGPT itself.
+[424.36 - 426.84]  If you're familiar with things like chatGPT and AI more
+[426.84 - 428.52]  generally nowadays, you know there is this thing called
+[428.52 - 430.72]  models, which are like statistical models that ultimately
+[430.72 - 432.44]  drive what the AI's can do.
+[432.44 - 434.40]  I'm going to go ahead and say model equals quote unquote,
+[434.40 - 437.60]  GPT-5, which is the latest and greatest version, at least,
+[437.60 - 438.76]  as of today.
+[438.76 - 440.88]  Now, down in my terminal window, I'm
+[440.88 - 444.68]  going to run a different command, Python of chat.py.
+[444.68 - 448.52]  And so long as I have made no typographical errors in this program,
+[448.52 - 453.52]  I should be able to ask OpenAI, not with chatGPT.com,
+[453.52 - 456.64]  but with my own code for the answer to some question.
+[456.64 - 458.92]  But I want to know what the answer to that question is.
+[458.92 - 461.72]  So I actually want to print out that response by saying
+[461.72 - 464.84]  print, response, output, text.
+[464.84 - 467.40]  In other words, these 10 lines, and it's not even 10 lines,
+[467.40 - 468.88]  because a few of them are blank, I've
+[468.88 - 472.24]  implemented my own chatbot that at the moment is hard coded
+[472.24 - 475.60]  that is permanently configured to only answer one question
+[475.60 - 476.92]  for me.
+[476.92 - 479.20]  And let's see what the cross of the fingers.
+[479.20 - 481.60]  CS50 is Harvard University's introductory computer science
+[481.60 - 483.92]  course, the intellectual enterprises of computer science
+[483.92 - 485.68]  in the art of programming, weirdly familiar,
+[485.68 - 487.52]  covering problem solving algorithms, data structures,
+[487.52 - 489.72]  and more using languages like C Python and SQL.
+[489.72 - 490.32]  OK.
+[490.32 - 493.60]  Interesting, but let's make the program itself more dynamic.
+[493.60 - 495.76]  Suppose you wanted a right code that actually
+[495.76 - 497.68]  asks the human what their question is,
+[497.68 - 500.76]  because very quickly might we want to learn something more
+[500.76 - 502.20]  than just this one question.
+[502.20 - 504.56]  So up here, I'm going to go and change my code
+[504.56 - 506.20]  and type something like this.
+[506.20 - 509.72]  Type prompt equals input with parentheses,
+[509.72 - 511.48]  more on this another time too.
+[511.48 - 513.64]  But what I'm going to ask the user for is to give me
+[513.64 - 514.84]  an actual prompt.
+[514.84 - 517.56]  That is a question that I want this AI to answer.
+[517.56 - 520.20]  And down here, what you'll notice, even if you've never
+[520.20 - 522.76]  programmed before, is that I can do something somewhat
+[522.76 - 523.68]  intuitive.
+[523.68 - 526.84]  And so far, as line 5 is now asking the human for input,
+[526.84 - 528.96]  let's just stipulate that this equal sign means store
+[528.96 - 531.80]  that answer in a variable called prompt.
+[531.80 - 534.20]  We're variables just like in math, x, y, or z.
+[534.20 - 535.96]  Let's go ahead and store that in prompt.
+[535.96 - 538.48]  So the input I want to give to open AI now
+[538.48 - 539.68]  is that actual prompt.
+[539.68 - 542.52]  So it's a placeholder containing whatever keystrokes
+[542.52 - 543.84]  the human typed in.
+[543.84 - 547.60]  If I now run that same command again, Python of chat.py,
+[547.60 - 549.68]  hit enter, cross my fingers.
+[549.68 - 552.96]  I'll see now dynamic prompting.
+[552.96 - 554.72]  So what's a question I might want to ask?
+[554.72 - 555.92]  Well, let's just say it again.
+[555.92 - 559.00]  In one sentence, whoops, in one sentence,
+[559.00 - 560.84]  what is CS50 question mark?
+[560.84 - 561.84]  Enter.
+[561.84 - 565.72]  And now the answer comes back as probably
+[565.72 - 568.12]  roughly the same, but a little bit different,
+[568.12 - 569.36]  the variance thereof.
+[569.36 - 572.20]  But maybe we can distill this even more succinctly.
+[572.20 - 574.84]  How about let's run it again, Python of chat.py,
+[574.84 - 578.64]  and let's say in one word, what is CS50?
+[578.64 - 581.92]  And see if the underlying AI obliges.
+[581.92 - 587.12]  And after a course in a word, so that's not all that incorrect.
+[587.12 - 589.04]  And maybe we can have a little fun with this now.
+[589.04 - 597.96]  How about in one word, which is better, maybe Harvard
+[597.96 - 600.60]  or Stanford question mark?
+[600.60 - 602.40]  Hope you picked right.
+[602.40 - 603.44]  Let's see.
+[603.44 - 606.40]  The answer is depends.
+[606.40 - 607.36]  OK.
+[607.36 - 609.16]  So would not in fact oblige.
+[609.16 - 610.32]  But notice what I keep doing.
+[610.32 - 613.84]  In this code, I keep providing a prompt as the human,
+[613.84 - 615.52]  in one sentence, in one word.
+[615.52 - 618.32]  Well, if you want the AI to behave in a certain way,
+[618.32 - 620.20]  why don't we just tell the underlying system
+[620.20 - 621.48]  to behave in that way?
+[621.48 - 623.68]  So why the human don't have to keep asking in one sentence,
+[623.68 - 625.04]  in one sentence, in one word?
+[625.04 - 627.00]  So we can actually introduce one other feature
+[627.00 - 629.48]  that you'll hear discussed in industry nowadays,
+[629.48 - 632.48]  which is not only a prompt from the user, which I'm
+[632.48 - 635.12]  going to now temporarily rename to user prompt,
+[635.12 - 636.84]  just to make clear it's coming from the user.
+[636.84 - 639.76]  I'm going to also give what's called a system prompt
+[639.76 - 644.40]  by setting this equal to some standardized instructions
+[644.40 - 646.56]  that I want the AI to respect.
+[646.56 - 651.92]  Like limit your answer to one sentence, quote unquote.
+[651.92 - 654.96]  And now, in addition to passing in as input,
+[654.96 - 658.52]  the user prompt, I'm going to actually tell open Ii
+[658.52 - 662.44]  to use these instructions coming from this other variable
+[662.44 - 663.88]  called system prompt.
+[663.88 - 666.76]  So in other words, I'm still using the same underlying service
+[666.76 - 669.24]  but I'm handing it now not only what the user typed in,
+[669.24 - 672.68]  but also this standardized text limit your answer to one sentence.
+[672.68 - 675.52]  So the human, like me, doesn't have to do that anymore.
+[675.52 - 679.16]  Let's now go back to my terminal, run Python of chat.py once more,
+[679.16 - 680.88]  and this time we'll be prompted.
+[680.88 - 684.28]  But now I can just ask, what is CS50 question mark?
+[684.28 - 690.28]  And I'll likely get a correct and similar answer to before.
+[690.28 - 691.64]  And indeed, it's Harvard University's
+[691.64 - 694.04]  flagship introductory computer science course dot dot dot.
+[694.04 - 695.48]  So it seems spot on too.
+[695.48 - 697.48]  But now we can have some fun with this too.
+[697.48 - 701.12]  And you might know that these GPs nowadays have sort of personalities.
+[701.12 - 703.60]  You can make them obliged to behave in one way or another.
+[703.60 - 705.32]  Why don't we go into our system prompt here
+[705.32 - 709.56]  and say something silly like, pretend you're a cat.
+[709.56 - 712.60]  And now, let's go back to the prompt one final time,
+[712.60 - 714.60]  run Python of chat.py.
+[714.60 - 717.52]  Prompt again will be, say, what is CS50?
+[717.52 - 723.92]  And with a final flourish of hitting enter, what do we get back?
+[723.92 - 726.40]  CS50 is Harvard University's introductory computer science course
+[726.40 - 727.92]  teaching programming algorithms, data structures,
+[727.92 - 728.64]  and problem solving.
+[728.64 - 730.40]  And it's available free online.
+[730.40 - 731.08]  Yeah.
+[731.08 - 734.00]  So that was enough to coerce this particular behavior.
+[734.00 - 737.04]  So this is to say that with programming,
+[737.04 - 740.36]  you have the ability in like 10 lines of text,
+[740.36 - 742.04]  not all of which you might understand yet,
+[742.04 - 744.00]  but that's the whole point of a class like this,
+[744.00 - 747.48]  to build fairly powerful things, maybe silly things like this.
+[747.48 - 749.28]  But in fact, it's using these same primitives
+[749.28 - 751.80]  that CS50 has its own virtual rubber duck.
+[751.80 - 753.60]  And we'll talk more about this in the weeks to come.
+[753.60 - 755.76]  Long story short, in the world of programming,
+[755.76 - 759.60]  it's kind of a thing to keep a rubber duck literally on your desk,
+[759.60 - 761.76]  or really any inanimate cute object like this.
+[761.76 - 764.32]  Because when you are struggling with some problem,
+[764.32 - 766.56]  some bug or mistake in your code, and you
+[766.56 - 768.96]  don't have a friend, a teaching assistant, a parent,
+[768.96 - 771.76]  or someone else who's more knowledgeable than you about code,
+[771.76 - 773.88]  well, you literally are encouraged in programming circles
+[773.88 - 776.20]  to like talk to the rubber duck.
+[776.20 - 778.36]  And it's through that process of just verbalizing
+[778.36 - 780.48]  your confusion and organizing your thoughts
+[780.48 - 783.68]  enough to convey it to another person or duck in this case
+[783.68 - 785.84]  that's so often that proverbial light bulb goes off
+[785.84 - 787.52]  and you realize, oh, I'm being an idiot,
+[787.52 - 789.96]  now I hear in my own thoughts the illogic
+[789.96 - 793.56]  or the mistake I'm making, and you solve that problem as well.
+[793.56 - 795.40]  So CS50 drawing inspiration from this
+[795.40 - 798.68]  will give to you a virtual duck in computer form.
+[798.68 - 800.44]  And in fact, among the other URLs you'll
+[800.44 - 801.80]  use over the course of the semester
+[801.80 - 804.24]  is that here, CS50.ai, which is also
+[804.24 - 807.20]  built into that previous URL, CS50.dev,
+[807.20 - 811.84]  whereby these are the AI's you can use in CS50 to solve problems
+[811.84 - 813.56]  and you are encouraged to do so.
+[813.56 - 814.84]  As you'll see in the course of syllabus,
+[814.84 - 816.16]  it is not reasonable.
+[816.16 - 817.96]  It is not allowed to use AI-based software
+[817.96 - 820.52]  other than CS50's own, be it claw, Gemini,
+[820.52 - 823.08]  Chatchy, Peteer, or the like, but it is reasonable
+[823.08 - 825.36]  and very much encouraged along the way to turn
+[825.36 - 828.08]  not only to humans like me, your teaching assistant,
+[828.08 - 831.40]  and others in the class, but to CS50's own AI-based software.
+[831.40 - 833.48]  And what you'll find is that this virtual duck
+[833.48 - 837.64]  is designed to behave as close to a good human tutor
+[837.64 - 840.24]  as you might expect from an actual human in the real world.
+[840.24 - 843.16]  Nose about CS50 knows how to lead you to a solution
+[843.16 - 847.64]  ideally without simply spoiling it and providing it outright.
+[847.64 - 850.44]  So with that said, that's sort of the end game
+[850.44 - 852.56]  to be able to write code like that and more,
+[852.56 - 854.80]  but let's really start back at the beginning
+[854.80 - 857.84]  and see how we can't get from zeros and ones
+[857.84 - 859.60]  that computer speak all the way back
+[859.60 - 861.08]  to artificial intelligence.
+[861.08 - 864.00]  So computer science is the, in the name of the course,
+[864.00 - 865.68]  computer science 50, but what is that?
+[865.68 - 867.48]  What's really just the study of information?
+[867.48 - 869.00]  How do you represent it?
+[869.00 - 870.00]  How do you process it?
+[870.00 - 871.56]  And very much germane to computer science
+[871.56 - 873.44]  is what the world calls computational thinking,
+[873.44 - 875.56]  which is just the application of ideas
+[875.56 - 879.48]  from computer science or CS to problems generally
+[879.48 - 880.48]  in the real world.
+[880.48 - 882.12]  And in fact, that's ultimately, I dare say,
+[882.12 - 884.28]  what computer science really is.
+[884.28 - 885.52]  It's about problem solving.
+[885.52 - 887.16]  And even though we use computers,
+[887.16 - 888.88]  you learn how to program along the way,
+[888.88 - 891.40]  these are really just tools and methodologies
+[891.40 - 893.92]  that you can leverage to solve problems.
+[893.92 - 895.00]  Now what does that mean?
+[895.00 - 897.44]  Well, a problem is perhaps most easily distilled
+[897.44 - 899.24]  into a simple picture like this.
+[899.24 - 901.88]  We've got some input, which is like the problem we want to solve,
+[901.88 - 905.08]  and the output, which is the goal we want, the solution there too.
+[905.08 - 907.64]  And then somewhere in the middle here is the proverbial black box,
+[907.64 - 910.80]  the sort of secret sauce that gets that input from output.
+[910.80 - 912.88]  So this then, I would say, is, in essence,
+[912.88 - 916.20]  is problem solving and thus computer science.
+[916.20 - 917.72]  But we have to agree, especially if we're
+[917.72 - 920.24]  going to use devices, Macs, PCs, phones, whatever.
+[920.24 - 922.76]  How do we all represent information, the inputs
+[922.76 - 925.08]  and the outputs in some standardized way?
+[925.08 - 925.96]  Is it with English?
+[925.96 - 926.80]  Is it with something else?
+[926.80 - 929.36]  Well, you all probably know, even if you're not computer people,
+[929.36 - 931.36]  that at the end of the day, computer somehow
+[931.36 - 933.80]  use zeros in one entirely.
+[933.80 - 935.52]  That is their entire alphabet.
+[935.52 - 937.60]  And in fact, you might be familiar already
+[937.60 - 939.12]  with certain such systems.
+[939.12 - 942.44]  So the unary notation, which means you essentially
+[942.44 - 944.80]  use single digits, like fingers on your hand.
+[944.80 - 946.88]  For instance, unary, aka base one,
+[946.88 - 948.48]  or something you can do on your own human hand.
+[948.48 - 952.32]  So for instance, with one human hand, how high can I count?
+[952.32 - 954.96]  All right, so hopefully, one, two, three, four, five.
+[954.96 - 959.52]  And if you want to count to six and to 11 and 10 and so forth,
+[959.52 - 962.36]  you need to take out another hand or your toes or the like.
+[962.36 - 963.36]  Because it's fairly limiting.
+[963.36 - 966.52]  But if I think a little harder, instead of just using unary,
+[966.52 - 969.24]  what if I use a different system instead?
+[969.24 - 970.56]  What about something like binary?
+[970.56 - 972.28]  Well, how high, if you think a little harder,
+[972.28 - 975.08]  can you count on one human hand?
+[975.08 - 978.00]  So 31, says someone who studied computer science before.
+[978.00 - 978.96]  But why is that?
+[978.96 - 980.60]  It's kind of hard to imagine, right?
+[980.60 - 984.80]  Because 1, 2, 3, 4, 5 seems to be the five possible patterns.
+[984.80 - 986.68]  But that's only when you're looking at the totality
+[986.68 - 988.72]  of fingers that are actually up, 5 in total,
+[988.72 - 990.96]  or 4 in total, or 1, or the like.
+[990.96 - 993.56]  But what if we take into account the pattern of fingers
+[993.56 - 995.44]  that are up, and we just standardize
+[995.44 - 996.92]  what each of those fingers represent?
+[996.92 - 999.96]  So maybe we all agree, like a good computer would too,
+[999.96 - 1002.68]  that maybe no fingers up means the number zero.
+[1002.68 - 1005.24]  And if we want to count to 1, let's go with the obvious.
+[1005.24 - 1006.44]  This is now 1.
+[1006.44 - 1009.72]  But instead of 2 being this, which was my first instinct,
+[1009.72 - 1015.60]  maybe 2 can just be this, a single second finger up like this.
+[1015.60 - 1019.16]  And that means we could now use 2 fingers up
+[1019.16 - 1022.08]  to represent 3, I'll propose.
+[1022.08 - 1025.12]  We can use just 1 middle finger up to offend everyone,
+[1025.12 - 1026.64]  but represent 4.
+[1026.64 - 1029.64]  I could maybe use these 2 fingers with some difficulty
+[1029.64 - 1033.32]  to represent 5, 6, 7.
+[1033.32 - 1036.32]  I'm already up to 7 having used only 3 fingers.
+[1036.32 - 1038.52]  And in fact, if we keep going higher and higher,
+[1038.52 - 1041.08]  I bet I can get as high as 31.
+[1041.08 - 1044.56]  For 32 possible combinations, but the first one was 0.
+[1044.56 - 1045.96]  So that's as high as we can count.
+[1045.96 - 1047.84]  So we'll make this connection in just a moment.
+[1047.84 - 1050.72]  But what I started to do there is something called base 2.
+[1050.72 - 1053.16]  Instead of just having fingers up or fingers down,
+[1053.16 - 1055.96]  I'm taking into account the positions of those fingers
+[1055.96 - 1059.92]  and giving meaning to this finger here, this finger here,
+[1059.92 - 1061.24]  this finger here, and so forth.
+[1061.24 - 1062.96]  Different weights, if you will.
+[1062.96 - 1067.12]  So the binary system is indeed all computers understand.
+[1067.12 - 1069.84]  And you might be familiar with some terminology here.
+[1069.84 - 1072.36]  Binary digit is not really something anyone really says,
+[1072.36 - 1075.84]  but the shorthand for that is going to be bit.
+[1075.84 - 1078.56]  So if you've heard of bits, and we'll soon see bytes,
+[1078.56 - 1081.48]  and then kilobytes and megabytes, and gigabytes and terabytes,
+[1081.48 - 1084.32]  and more, this just refers to a bit,
+[1084.32 - 1090.08]  meaning a single binary digit, either a 0 or a 1.
+[1090.08 - 1092.56]  A 0 is perhaps most simply represented
+[1092.56 - 1095.40]  by just like turning, maybe keeping a finger down,
+[1095.40 - 1097.20]  or in the world of computers, which
+[1097.20 - 1099.76]  have access to electricity, be it from the wall,
+[1099.76 - 1102.96]  or maybe a battery, you know what we could do?
+[1102.96 - 1105.08]  We could just decide, sort of universally,
+[1105.08 - 1108.92]  that when a light bulb is off, that thing represents a 0.
+[1108.92 - 1110.88]  And when the light bulb is on, that thing's
+[1110.88 - 1113.16]  going to represent a 1 instead.
+[1113.16 - 1114.16]  Now, why is this?
+[1114.16 - 1115.96]  Well, electricity is such a simple thing.
+[1115.96 - 1118.28]  It's either flowing, or it's not.
+[1118.28 - 1120.36]  And we don't even have to therefore worry about how much
+[1120.36 - 1121.36]  of it is flowing.
+[1121.36 - 1123.96]  And if you're regularly remember a little bit about voltage,
+[1123.96 - 1125.80]  we can sort of be like 0 volts.
+[1125.80 - 1128.12]  Nothing's there available for us, or maybe it's 5 volts,
+[1128.12 - 1129.84]  or something else in between.
+[1129.84 - 1133.76]  But what's nice about binary, only how using 0s and 1s
+[1133.76 - 1136.24]  is that it maps really nicely to the real world
+[1136.24 - 1138.36]  by throwing a light switch on and off.
+[1138.36 - 1140.80]  You can represent information by just using a little bit
+[1140.80 - 1143.08]  of electricity or the lack thereof.
+[1143.08 - 1144.36]  So what do I mean by this?
+[1144.36 - 1149.40]  Well, suppose we want to start counting using binary 0s and 1s
+[1149.40 - 1149.72]  only.
+[1149.72 - 1151.68]  Well, let's think of them metaphorically as akin
+[1151.68 - 1153.28]  to these light bulbs here.
+[1153.28 - 1155.44]  And in fact, let me grab a few of these light bulbs,
+[1155.44 - 1158.72]  and let me propose that if we want to represent the number 0,
+[1158.72 - 1162.56]  well, it stands to reason that here, single light bulb that
+[1162.56 - 1165.72]  is off can be agreed upon as representing 0.
+[1165.72 - 1168.32]  Now, in practice, computers don't have little light bulbs
+[1168.32 - 1171.40]  inside, but they do have little switches inside.
+[1171.40 - 1174.40]  Millions of tiny little things called transistors
+[1174.40 - 1176.72]  that have turned on can allow it to capture a little bit
+[1176.72 - 1180.08]  of electricity and effectively turn on a metaphorical bulb
+[1180.08 - 1181.44]  or the switch can go off.
+[1181.44 - 1183.80]  The transistor can go off, and therefore let the electricity
+[1183.80 - 1186.56]  dissipate, and you have just now a 0.
+[1186.56 - 1191.16]  Unfortunately, even though I can let some electricity,
+[1191.16 - 1193.64]  here's the battery I've mentioned is required,
+[1193.64 - 1195.96]  even though we might have some electricity available to us,
+[1195.96 - 1197.60]  I can therefore count to 1.
+[1197.60 - 1199.00]  But how do I go about counting?
+[1201.48 - 1202.36]  Hardware problem.
+[1202.36 - 1204.88]  How do I go about counting higher than 1
+[1204.88 - 1208.40]  with just a light bulb?
+[1208.40 - 1209.40]  Yeah, so we need more of them.
+[1209.40 - 1212.00]  So let me grab another one here, and now I
+[1212.00 - 1214.40]  could put it next to it, and this too, all claim,
+[1214.40 - 1216.16]  is just still the number 1.
+[1216.16 - 1218.04]  But if I want to turn two of them on,
+[1218.04 - 1220.16]  well, that would be, I could count to two.
+[1220.16 - 1222.84]  And if I may be grab another one, now I can count as high
+[1222.84 - 1224.48]  as 3, but wait a minute.
+[1224.48 - 1227.28]  I'm doing something wrong, because with three human fingers,
+[1227.28 - 1229.84]  how high was they able to count?
+[1229.92 - 1231.88]  So seven, in total, starting at zero.
+[1231.88 - 1233.36]  So I've done something wrong here,
+[1233.36 - 1234.80]  but let me be a little more clever than
+[1234.80 - 1237.08]  at about the pattern that I'm actually using.
+[1237.08 - 1242.04]  Perhaps this can still be 1, but just like my finger went up
+[1242.04 - 1244.92]  and only one finger, in the second version of this,
+[1244.92 - 1249.64]  this can be what we represent as 2, which one do I want
+[1249.64 - 1250.76]  to turn on as 3?
+[1250.76 - 1253.08]  You're left or you're right.
+[1253.08 - 1255.60]  So you're right, because now this matches what I was doing
+[1255.60 - 1257.56]  with my fingers a moment ago, and I claimed we could
+[1257.56 - 1259.16]  represent 3 like this.
+[1259.16 - 1260.84]  If we want to represent 4, that's fine.
+[1260.84 - 1265.36]  We have to turn that off, this off, and this on.
+[1265.36 - 1266.96]  And that's somehow 4.
+[1266.96 - 1268.20]  And let's go all the way up to 7.
+[1268.20 - 1271.40]  Which ones need to be on to represent the number 7?
+[1271.40 - 1273.20]  All right, so all of them here.
+[1273.20 - 1275.56]  Now, if you're not among those who just sort of naturally
+[1275.56 - 1277.96]  said all of them, like what the heck is going on?
+[1277.96 - 1279.32]  How do I half the people in this room
+[1279.32 - 1281.56]  know what these patterns are supposed to be?
+[1281.56 - 1283.60]  Well, maybe you're remembering what I do with my fingers,
+[1283.60 - 1285.76]  but it turns out you're already pretty familiar
+[1285.76 - 1288.44]  with systems like this, even if you might not have put
+[1288.44 - 1289.28]  a name to it.
+[1289.28 - 1290.92]  So in the human world, the real world,
+[1290.92 - 1294.12]  most of us deal every day with the so-called base 10
+[1294.12 - 1294.60]  system.
+[1294.60 - 1297.32]  Otherwise known as decimal, deck implying 10,
+[1297.32 - 1299.04]  because in the decimal system, you
+[1299.04 - 1302.48]  have 10 digits available to 0 through 9.
+[1302.48 - 1307.16]  In the binary system, we only had 2 by implying 2, so 0 and 1.
+[1307.16 - 1311.56]  And you, Nerry, we had just 1, a single digit there or not.
+[1311.56 - 1313.00]  So in the decimal system, we just
+[1313.00 - 1315.48]  have more of a vocabulary to play with.
+[1315.48 - 1317.80]  And yet, you and I have been doing this since grade school.
+[1317.80 - 1320.52]  So this is obviously the number 123.
+[1320.52 - 1321.24]  But why?
+[1321.24 - 1324.08]  It's technically just three symbols, 1, 2, 3.
+[1324.08 - 1327.36]  But most of us, your mind immediately goes 123.
+[1327.36 - 1329.04]  Pretty obvious, pretty natural.
+[1329.04 - 1331.44]  But at some point, you, like me, were probably
+[1331.44 - 1333.52]  taught that this is the one's place.
+[1333.52 - 1335.24]  And this is the 10's place.
+[1335.24 - 1338.24]  And this is the 100's place, and so forth.
+[1338.24 - 1342.56]  And the reason that this pattern of symbols, 1, 2, 3,
+[1342.56 - 1345.92]  is 123, is that we're all doing some quick mental math
+[1345.92 - 1349.24]  and realizing, well, that's 100 times 1, plus 10 times 2,
+[1349.24 - 1350.44]  plus 1 times 3.
+[1350.44 - 1353.96]  Oh, OK, there's how we get 100 plus 20 plus 3 gives us
+[1353.96 - 1357.12]  the number we all know mathematically is 123.
+[1357.12 - 1360.24]  Well, it turns out whether you're using decimal or binary
+[1360.24 - 1363.36]  or other base systems that we'll talk about later in the course,
+[1363.36 - 1365.16]  the system is still fundamentally the same.
+[1365.16 - 1366.68]  Let's kind of generalize this away.
+[1366.68 - 1369.88]  Here's a three digit number in some base system, specifically
+[1369.88 - 1370.44]  in decimal.
+[1370.44 - 1372.80]  And I know that only because of the placeholders
+[1372.80 - 1374.80]  that I've got on top of each of these numbers.
+[1374.80 - 1378.20]  But if we do a little bit of math here, 1, 10, 100,
+[1378.20 - 1380.88]  1,000, 10,000, and so forth, what's the pattern?
+[1380.88 - 1384.08]  Well, technically, this is 10 to the 0, 10 to the 1, 10
+[1384.08 - 1386.20]  to the 2, and so forth.
+[1386.20 - 1390.08]  And we're using 10 because we can use as many as 10 digits
+[1390.08 - 1391.88]  under each of those columns.
+[1391.88 - 1393.48]  But if we take some of those digits away
+[1393.48 - 1396.04]  and go from decimal down to binary,
+[1396.04 - 1399.00]  the motivation being it's way easier for a computer
+[1399.00 - 1402.68]  to distinguish electricity being on or off
+[1402.68 - 1405.88]  than coming up with like 10 unique levels of electricity
+[1405.88 - 1406.68]  to distinguish among.
+[1406.68 - 1407.60]  You could do it.
+[1407.60 - 1409.80]  It would be annoying and difficult to build and hardware.
+[1409.80 - 1414.32]  You could do it so much simpler to just say on and off.
+[1414.32 - 1416.28]  It's a nice, simple world that way.
+[1416.28 - 1419.44]  So let's change the base from 10 to 2.
+[1419.44 - 1420.48]  And what does this get us?
+[1420.48 - 1424.24]  Well, if we now undo the math, that's 2 to the 0 is 1.
+[1424.24 - 1425.28]  2 to the 1 is 2.
+[1425.28 - 1426.80]  2 to the 2 is 4.
+[1426.80 - 1429.92]  So the mental math is now about to be the same.
+[1429.92 - 1433.12]  But the columns represent something a little bit different.
+[1433.12 - 1436.24]  So for instance, if I turn all of these off again,
+[1436.24 - 1441.24]  such that I've got off, off, off, otherwise known as 0, 0, 0,
+[1441.24 - 1446.96]  it's 0 because it's 4 times 0 plus 2 times 0 plus 1 times 0
+[1446.96 - 1448.28]  still gives me 0.
+[1448.28 - 1451.56]  By contrast, if I turn on maybe just this one
+[1451.56 - 1456.12]  all the way over on the left, well, that's 4 times 1
+[1456.12 - 1458.92]  because on represents 1 and off represents 0
+[1458.92 - 1462.32]  plus 2 times 0 plus 1 times 0, that gives me 4.
+[1462.32 - 1465.88]  And if I turn both of these on, such that all three of them
+[1465.88 - 1473.56]  are now on, on, on, on, aka 111, that's 4 times 1 plus 2 times 1
+[1473.56 - 1476.44]  plus 1 times 1, that then gives me 7.
+[1476.44 - 1478.52]  And we can keep adding more and more bits to this.
+[1478.52 - 1480.96]  In fact, if we go all the way up numerically,
+[1480.96 - 1483.88]  here's how we would represent in binary, the number
+[1483.88 - 1485.24]  you and I know is 0.
+[1485.24 - 1487.60]  Here's how we would represent 1.
+[1487.60 - 1492.52]  Here's how we would represent 2 and 3 and 4 and 5.
+[1492.52 - 1494.52]  And you can kind of see in your mind's eye now
+[1494.52 - 1498.24]  because I only have 0's and 1's and no 2's or 3's,
+[1498.24 - 1499.92]  not to mention 9's, I'm essentially
+[1499.92 - 1501.60]  going to be carrying a 1 in a moment
+[1501.60 - 1502.96]  if we were to be doing some math.
+[1502.96 - 1507.20]  So to go from 5 to 6, that's why the 1 ends up in the middle
+[1507.20 - 1507.80]  column.
+[1507.80 - 1511.52]  To go to 7 here, gives us now 111 or on, on, on,
+[1511.52 - 1516.24]  how do I represent 8 using 1's and 0's?
+[1516.24 - 1517.24]  Yeah.
+[1518.24 - 1520.24]  Yeah, so we're going to need to add another digit.
+[1520.24 - 1522.24]  We need to throw hardware at the problem
+[1522.24 - 1524.24]  using an additional digit so that we actually
+[1524.24 - 1526.16]  have a column representing 8.
+[1526.16 - 1528.60]  Now, as an aside, and we'll talk about this before long,
+[1528.60 - 1531.76]  if you don't have an additional digit available,
+[1531.76 - 1534.48]  if your computer doesn't have enough memory, so to speak,
+[1534.48 - 1539.08]  you might accidentally count from 0, 1, 2, 3, 4, 5, 6, 7,
+[1539.08 - 1541.84]  and then accidentally end up back at 0.
+[1541.84 - 1543.88]  Because if there's no room to store,
+[1543.88 - 1547.64]  the fourth bit, well, all you have is part of the number.
+[1547.64 - 1549.52]  And this is going to create all sorts of problems
+[1549.52 - 1552.24]  then, ultimately, in the real world.
+[1552.24 - 1554.60]  So let me go ahead and put these back and propose
+[1554.60 - 1557.04]  that we have a system now if you
+[1557.04 - 1560.48]  agree to sort of count numbers in this way via which we can
+[1560.48 - 1563.60]  represent information in some standard way.
+[1563.60 - 1565.20]  And all the device underneath the hood
+[1565.20 - 1567.44]  needs is a bit of electricity to make this work.
+[1567.44 - 1569.00]  It's got to be able to turn things on,
+[1569.00 - 1570.76]  aka use some transistors, and it's
+[1570.76 - 1572.52]  got to be able to turn those things off.
+[1572.52 - 1576.08]  So it's to represent zeros instead of ones.
+[1576.08 - 1578.48]  But the reality is, like, two bits, three bits,
+[1578.48 - 1580.76]  four bits aren't very useful in the real world,
+[1580.76 - 1582.84]  because even with three bits, you can count to seven,
+[1582.84 - 1584.56]  with four, you can count to 15.
+[1584.56 - 1586.60]  This is aren't very big numbers, so it tends
+[1586.60 - 1589.84]  to be more common to actually use units of measure
+[1589.84 - 1592.08]  of eight bits at a time.
+[1592.08 - 1593.80]  A byte is just that.
+[1593.80 - 1595.44]  One byte is eight bits.
+[1595.44 - 1597.76]  So if you've ever used the vernacular of kilobytes,
+[1597.76 - 1599.72]  megabytes, gigabytes, that's just
+[1599.72 - 1601.68]  referring to some number of bits.
+[1601.68 - 1606.48]  But eight of them, together, compose one individual byte.
+[1606.48 - 1610.48]  So here, for instance, is a byte worth of bits, eight of them
+[1610.48 - 1611.12]  total.
+[1611.12 - 1613.32]  I've added all the additional placeholders,
+[1613.32 - 1615.16]  and what number does this represent in decimal,
+[1615.16 - 1618.96]  even though you're looking at eight binary digits?
+[1618.96 - 1622.20]  It's a zero, because, like, literally every column is a zero.
+[1622.20 - 1623.88]  Now this is a bit more of a mental math,
+[1623.88 - 1625.60]  but, unless you know what I already, what
+[1625.60 - 1627.24]  if I change all of the zeros to ones?
+[1627.24 - 1630.84]  I turn all eight light bulbs on, what number is this?
+[1630.84 - 1632.52]  Yeah, so 255.
+[1632.52 - 1635.00]  Now, some of those of you who didn't get that instantly,
+[1635.00 - 1635.52]  that's fine.
+[1635.52 - 1637.00]  You could certainly do the math manually.
+[1637.00 - 1639.16]  I dare say some of you have some prior knowledge
+[1639.16 - 1640.96]  of how to do this sort of system.
+[1640.96 - 1645.00]  But 255 means that if you start counting at zero,
+[1645.00 - 1650.72]  and you go all the way up to 255, OK, that's 256 total possibilities.
+[1650.72 - 1654.04]  Once you include zero in the total number of patterns of zeros
+[1654.04 - 1656.84]  and ones, and this is just going to be one of these common numbers
+[1656.84 - 1660.08]  in computer science, 256Y, because it's
+[1660.08 - 1663.64]  referring to eight of something, two to the eight,
+[1663.64 - 1666.20]  gives you 256, and so you're going to commonly
+[1666.20 - 1668.40]  see certain values like that, 256.
+[1668.40 - 1669.88]  Back in the day, computers could only
+[1669.88 - 1672.64]  show 256 colors on the screen.
+[1672.64 - 1675.44]  Certain graphics formats nowadays that you might download
+[1675.44 - 1677.92]  can only use as many as 256 colors,
+[1677.92 - 1679.72]  because, as we'll see, they're only
+[1679.72 - 1682.48]  using, for instance, eight bits, and therefore,
+[1682.48 - 1687.08]  they can only represent so many colors of the rainbow as a result.
+[1687.08 - 1691.84]  So this, then, is how we might go from just zeros and ones,
+[1691.84 - 1695.56]  electricity inside of a computer to storing actual numbers,
+[1695.56 - 1696.44]  with which we're familiar.
+[1696.44 - 1698.28]  And honestly, we can go higher than 256Y,
+[1698.28 - 1701.48]  what do you need to count higher than 256Y, a ninth bit,
+[1701.48 - 1703.36]  a tenth bit, an 11th bit, and so forth.
+[1703.36 - 1706.04]  And it turns out common conventions nowadays,
+[1706.04 - 1710.36]  and we'll see this in code two, is to use as many as 32 bits
+[1710.36 - 1712.60]  at a time, so that's a good chunk of bits,
+[1712.60 - 1715.48]  and anyone want to ballpark how high you can count if you've
+[1715.48 - 1719.92]  got 32 bits available to you?
+[1719.92 - 1721.20]  Oh, fewer people now.
+[1721.20 - 1722.84]  Yeah, in the back.
+[1722.84 - 1726.00]  Yeah, so it's roughly 4 billion, and it's technically 2 billion,
+[1726.00 - 1728.36]  if you also want to represent negative numbers,
+[1728.36 - 1733.28]  but we'll revisit that question, but 2 to the 30-second power is roughly 4 billion.
+[1733.28 - 1736.20]  However, nowadays, it's even more common with the max and PC,
+[1736.20 - 1738.68]  as you might have on your laps and even your phones nowadays,
+[1738.68 - 1741.80]  to use 64 bits, which is a big enough number
+[1741.80 - 1743.88]  that I'm not even sure offhand how to pronounce it.
+[1743.88 - 1745.80]  That's a lot of permutations.
+[1745.80 - 1748.56]  That's 2 to the 64 possible permutations,
+[1748.56 - 1750.32]  but that's increasingly commonplace.
+[1750.32 - 1751.88]  And as an aside, just to dovetail things
+[1751.88 - 1754.20]  with our discussion of AI, among the reasons
+[1754.20 - 1756.12]  that we're living through over these past few years,
+[1756.12 - 1759.28]  especially this crazy, interesting time of AI,
+[1759.28 - 1762.80]  is because computers have been getting so much faster,
+[1762.80 - 1766.64]  exponentially so over time, they have so much more memory available to them.
+[1766.64 - 1768.64]  There's so much data out there on the internet,
+[1768.64 - 1771.16]  in particular, to train these models,
+[1771.16 - 1773.24]  that it's an interesting confluence of hardware,
+[1773.24 - 1775.64]  now actually meeting the mathematics and statistics
+[1775.64 - 1777.32]  that we'll talk about later in the class,
+[1777.32 - 1781.40]  that ultimately make tools like the cap we just built possible.
+[1781.40 - 1783.12]  But of course, computers are not all math,
+[1783.12 - 1786.16]  and in fact, we'll use very little math per say in this class.
+[1786.16 - 1788.72]  And so let's move away pretty quickly from just zeros and ones
+[1788.72 - 1791.04]  and talk about letters of the alphabet, say in English.
+[1791.04 - 1792.84]  Here is the letter A.
+[1792.84 - 1795.68]  Suppose you want to use this letter in an email,
+[1795.68 - 1797.56]  a text message, or any other program.
+[1797.56 - 1799.96]  What is the computer doing underneath the hood?
+[1799.96 - 1804.16]  How can the computer store a capital letter A in English?
+[1804.16 - 1807.00]  If at the end of the day, all the computer has access to
+[1807.00 - 1812.12]  is a source of electricity from the wall or from a battery.
+[1812.12 - 1815.36]  And it has a lot of switches that it can turn on and off,
+[1815.36 - 1821.44]  and treat the electricity in units of eight, or 32, or 64, or whatever.
+[1821.44 - 1823.44]  How might a computer represent a letter A?
+[1823.44 - 1826.28]  I think it's a bit like that.
+[1826.28 - 1829.36]  Yeah, we need to give it an identity, so to speak, as an integer.
+[1829.36 - 1833.76]  In other words, at the end of the day, if your entire canvas, so to speak,
+[1833.76 - 1838.04]  consists only of zeros and ones, like that is going to be the answer to every question today.
+[1838.04 - 1841.24]  You only have zeros and ones as the solution to these problems.
+[1841.24 - 1845.68]  We just need to agree what pattern of zeros and ones, and therefore what integer,
+[1845.68 - 1849.72]  what number shall be used to represent the letter A.
+[1849.72 - 1853.48]  And hopefully, when we look at that pattern of zeros and ones,
+[1853.48 - 1855.72]  in the right context, we'll indeed see it as an A.
+[1855.72 - 1860.40]  So if we look inside of a computer, so to speak, in the context of a text messaging program,
+[1860.40 - 1864.20]  or a word processor, or anything like that, that pattern shall be interpreted,
+[1864.20 - 1866.00]  hopefully, as a capital letter A.
+[1866.00 - 1870.20]  But if I open up macOS or Windows or my phone's calculator program,
+[1870.20 - 1875.72]  I would want that same pattern of zeros and ones to be interpreted instead as a number.
+[1875.72 - 1877.96]  If I open up Photoshop, as we'll soon see,
+[1877.96 - 1882.88]  I want that same pattern of zeros and ones to be interpreted as a color, presumably,
+[1882.88 - 1884.80]  not to mention videos and sound, and so forth,
+[1884.80 - 1886.48]  but it's all just zeros and ones.
+[1886.48 - 1890.32]  And so even though I, when writing that chat program a few minutes ago,
+[1890.32 - 1894.48]  didn't have to worry about telling the computer, oh, this is text, this is a number,
+[1894.48 - 1897.92]  this is something else, we'll see, as we write code ourselves,
+[1897.92 - 1902.76]  that you as the programmer will have control over telling the computer how to treat
+[1902.76 - 1906.36]  some pattern of zeros and ones, telling it this is a number, this is a color,
+[1906.36 - 1909.04]  this is a letter, or something else.
+[1909.04 - 1910.88]  How do we represent the letter A?
+[1910.88 - 1914.64]  Well, turns out a bunch of humans in a room years ago decided,
+[1914.64 - 1921.16]  this pattern of zeros and ones shall be known globally as a capital letter English A.
+[1921.16 - 1922.28]  What is that number?
+[1922.28 - 1926.60]  If you do the quick mental math, so indeed 65, because we had a one in the 60s,
+[1926.60 - 1928.96]  fours place and a one in the ones place.
+[1928.96 - 1930.84]  So 65, that's just sort of it.
+[1930.84 - 1934.44]  It would have been nice if it were just the number one, or maybe the number zero,
+[1934.44 - 1939.68]  but at least after the capital letter A, they kept things consistent, such that,
+[1939.68 - 1942.88]  if you want to represent a letter B, it's going to be 66.
+[1942.88 - 1944.60]  Capital letter C, it's going to be 66.
+[1944.60 - 1945.60]  So, what's the number seven Y?
+[1945.60 - 1948.12]  Because the humans in this room, a bunch of Americans at the time,
+[1948.12 - 1952.68]  standardized on what's called ASCII, the American Standard Code for Information Interchange.
+[1952.68 - 1956.72]  It doesn't matter what the acronym represents, but it was just a mapping.
+[1956.72 - 1960.32]  Someone on a piece of paper essentially started writing down letters of the alphabet
+[1960.32 - 1964.52]  and corresponding numbers so that computers subsequently could all speak
+[1964.52 - 1967.00]  that same standard representation.
+[1967.00 - 1968.40]  And here's an X or TheraV.
+[1968.40 - 1971.96]  In this case, we're seeing seven bits worth, but eventually we ended up using eight bits
+[1971.96 - 1973.80]  in total to represent letters.
+[1973.80 - 1976.92]  And some of these are fairly cryptic, maybe more on those another time,
+[1976.92 - 1980.12]  but down here, if we highlight just one column, we'll see that indeed.
+[1980.12 - 1986.48]  On this cheat sheet, 65 is capital A, 66 is B, 67 is C, and so forth.
+[1986.48 - 1989.04]  So why don't we do a little exercise here?
+[1989.04 - 1992.56]  What pattern of zeros and ones do I see here?
+[1992.56 - 1996.00]  I've got three bytes, so three sets of eight bits,
+[1996.00 - 1998.64]  and even though there's no placeholders now over the columns,
+[1998.64 - 2003.04]  what is this number?
+[2003.04 - 2005.40]  It's 60.
+[2005.40 - 2012.48]  Yeah, so we got the ones, twos, fours, eights, 16, 32, 64s columns.
+[2012.48 - 2015.36]  So indeed, this is going to be the number 72.
+[2015.36 - 2017.92]  72, this is not what computer scientists spend their day doing.
+[2017.92 - 2020.92]  This is just to reinforce what it is we just looked at, and I'll spoil it.
+[2020.92 - 2024.52]  The rest of these numbers are 72, 73, 33.
+[2024.52 - 2027.48]  And anyone in this room could have done that if you took out a piece of paper,
+[2027.48 - 2031.68]  figured out what the columns are, and just do a bit of quick or a mental or written math.
+[2031.68 - 2035.76]  But this is to say, suppose that you just got a text message or an email
+[2035.76 - 2039.08]  that if you had the ability to look underneath the hood of the computer
+[2039.08 - 2043.28]  and see what pattern of zeros and ones did you just receive over the internet,
+[2043.28 - 2047.56]  suppose that pattern of zeros and ones was three bytes of bits,
+[2047.56 - 2052.24]  which when you do the math are the numbers 72, 73, 33.
+[2052.24 - 2053.32]  Well, here's the cheat sheet again.
+[2053.32 - 2055.96]  What message did you just get?
+[2055.96 - 2057.52]  Yeah, so it's high, why?
+[2057.52 - 2060.92]  Because 72 is H, and 73 is I.
+[2060.92 - 2064.20]  Now, some of you said, hi, fairly emphatically, why?
+[2064.20 - 2067.20]  Well, 33 turns out you wouldn't know this unless you looked it up
+[2067.20 - 2070.00]  or someone told you is an exclamation point.
+[2070.00 - 2073.40]  So literally, if you were to text someone like right now, if you haven't already,
+[2073.40 - 2078.32]  H-I exclamation point in all caps, you would essentially be sending three bytes
+[2078.32 - 2081.84]  of information somehow over the internet to that recipient.
+[2081.84 - 2085.36]  And because their phone similarly understands ASCII,
+[2085.36 - 2091.20]  because it was programmed years ago to do so, it knows to show you H-I exclamation point
+[2091.20 - 2096.28]  and not a number, three numbers, no less, or colors, or something else altogether.
+[2096.28 - 2100.24]  So here we then have high, three digits in a row here.
+[2100.24 - 2101.84]  What else is worth noting here?
+[2101.84 - 2105.72]  Well, there's some fun sort of trivia embedded even in this cheat sheet.
+[2105.72 - 2111.04]  So here again is A, B, C, D, E, F, G, and so forth, 65 on down.
+[2111.04 - 2118.00]  Let me just highlight over here the lowercase letters, 97, 98, 99, and so forth.
+[2118.00 - 2124.76]  If I go back and forth, does anyone notice the consistent pattern between these two?
+[2124.76 - 2130.00]  Yeah, so the lowercase letters are 32 away from the uppercase letters.
+[2130.00 - 2131.00]  Why don't we know that?
+[2131.00 - 2134.44]  Well, 97 minus 65 is, yeah, 32.
+[2134.44 - 2139.32]  98 minus 66 is, okay, 32, and that pattern continues.
+[2139.32 - 2140.32]  What does this mean?
+[2140.32 - 2141.60]  Well, computers know how to do this.
+[2141.60 - 2144.88]  Most normal humans don't need this information, but what it means is,
+[2144.88 - 2149.04]  if you are representing in binary, with your transistors on and off,
+[2149.04 - 2152.92]  representing some pattern, and this is the pattern, representing capital letter A,
+[2152.92 - 2157.28]  which is why we have a 1 in the 64th place and a 1 in the 1's place,
+[2157.28 - 2162.08]  how does a computer go about lowercaseing this same letter?
+[2162.08 - 2162.60]  Yeah.
+[2165.44 - 2165.96]  Perfect.
+[2165.96 - 2171.44]  All the computer has to do is change this one bit in the 32's place to a 1,
+[2171.44 - 2176.92]  because that has the effect mathematically per our discussion of adding the number 32 to whatever it is.
+[2176.92 - 2180.84]  So it turns out you can force text from uppercase to lowercase or back
+[2180.84 - 2187.04]  by just changing a single bit inside of that pattern of 8 bits in total.
+[2187.04 - 2189.76]  All right, why don't we maybe reinforce this with another quick exercise?
+[2189.76 - 2192.04]  We have an opportunity, perhaps, here for,
+[2192.04 - 2194.40]  I'm going to give you some stress balls right at the very start of class.
+[2194.40 - 2199.76]  We get eight volunteers to come up on stage, maybe over here and over here.
+[2199.76 - 2203.76]  And over here on the left, let me go all the way on the right.
+[2203.76 - 2207.20]  Let's see, okay, the high hand here, the hand that's highest there, yes,
+[2207.20 - 2208.48]  we're making eye contact.
+[2208.48 - 2213.08]  How about all the way, let's see, let's go here in the crimson sweatshirt here
+[2213.08 - 2217.72]  and how about in the white shirt here, come on up, did I count correctly?
+[2217.72 - 2222.64]  Let's see, come on down, the eighth of view.
+[2222.64 - 2223.64]  I didn't count right, did I?
+[2223.64 - 2226.76]  One, two, three, four, five, six.
+[2226.76 - 2228.60]  It's ironic that I'm not counting correctly here.
+[2228.60 - 2230.32]  How about on the left and gray?
+[2230.32 - 2233.80]  Okay, oh, okay, in black here, come on down.
+[2233.80 - 2234.64]  All right, hopefully this is eight.
+[2234.64 - 2241.84]  One, two, three, four, five, six, seven, seven, I pretty, okay, eight, there we go.
+[2241.84 - 2244.96]  All right, so let's go ahead and do the following exercise.
+[2244.96 - 2247.16]  I've got some sheets of paper pre-printed here.
+[2247.16 - 2250.60]  If each of you indeed want to do exactly what you're doing in line up from left to right,
+[2250.60 - 2253.68]  each of you is going to represent a placeholder essentially.
+[2253.68 - 2260.64]  So we have over here the ones place, all the way over here, and then we have the choose place,
+[2260.64 - 2270.72]  and the force place, and the eighth, 16, 32, 64, 128, and we come bearing a microphone.
+[2270.72 - 2274.68]  If each of you want to say a quick hello, your name, your dorm or house, and something besides
+[2274.68 - 2277.84]  computer science that you're studying or want to.
+[2277.84 - 2278.84]  Hi, I'm Al.
+[2278.84 - 2279.84]  That's loud, okay.
+[2279.84 - 2287.32]  I'm Allison, I'm a freshman in Matthews, and I like climbing, and I'm thinking of CS and
+[2287.32 - 2288.32]  Econ.
+[2288.32 - 2289.32]  Number two.
+[2289.32 - 2291.04]  Hi, I'm Lily.
+[2291.04 - 2295.32]  I'm in heral but this year, and I'm thinking of doing CS in government.
+[2295.32 - 2297.12]  Nice to meet.
+[2297.12 - 2298.80]  Hi, I'm Sean.
+[2298.80 - 2303.04]  I'm in Canada Hall, and I'm thinking of doing astrophysics and CS.
+[2303.04 - 2304.04]  Welcome.
+[2304.04 - 2305.04]  Hi, I'm Grodin.
+[2305.04 - 2312.04]  I'm doing applied math with a specialization in CS and Econ, and I'm in Widlow's World,
+[2312.04 - 2314.04]  and I like going to the gym.
+[2314.04 - 2315.04]  Nice, 16.
+[2315.04 - 2320.44]  Hi, I'm Shiv, studying Mecky, and I'm in Canada, did you?
+[2320.44 - 2321.44]  Nice.
+[2321.44 - 2322.44]  Hi, I'm Sophia.
+[2322.44 - 2326.44]  I'm in Thayer, and I'm think of doing electrical engineering.
+[2326.44 - 2327.44]  Welcome.
+[2327.44 - 2334.24]  Hi, my name is Marie, and I'm in Canada, B, and I really like CS, physics, and astrophysics.
+[2335.24 - 2337.24]  Hi, I'm Alissa.
+[2337.24 - 2338.80]  I'm in Holworthy.
+[2338.80 - 2343.44]  I'm also thinking of studying math or physics, and I also like to climb.
+[2343.44 - 2344.44]  Nice.
+[2344.44 - 2345.44]  Welcome to you all.
+[2345.44 - 2349.12]  So on the backs of their sheets of paper, they have a little cheat sheet that's describing
+[2349.12 - 2351.40]  what they should do in each of three rounds.
+[2351.40 - 2353.96]  We're going to spell out together a three letter word.
+[2353.96 - 2358.56]  You all, as the audience, have a cheat sheet above you that represents numbers, two letters.
+[2358.56 - 2360.44]  These folks don't necessarily know what they're spelling.
+[2360.44 - 2362.36]  They only know what they individually are spelling.
+[2362.36 - 2366.88]  So if your sheet of paper tells you to represent a zero in a given round, just kind of stand
+[2366.88 - 2368.44]  there awkwardly, no hands up.
+[2368.44 - 2372.52]  But if you're told on your sheet of paper to represent a one, just raise a single hand
+[2372.52 - 2376.40]  to make obvious to the audience that you're representing a one and not a zero.
+[2376.40 - 2380.20]  And the goal here is to figure out what we are spelling using this system called ASCII.
+[2380.20 - 2385.24]  All right, round one, execute.
+[2385.24 - 2389.04]  What number is this here?
+[2389.04 - 2391.56]  I'm hearing ssss.
+[2391.56 - 2393.84]  You can just shout it out, what number?
+[2393.84 - 2401.60]  66 or B. So you're spelling B. All right, hands down, round two.
+[2401.60 - 2405.64]  More math.
+[2405.64 - 2407.84]  Feel free to shout it out.
+[2407.84 - 2408.44]  Oh, I heard it.
+[2408.44 - 2410.24]  Yes, 79, which is?
+[2410.24 - 2411.76]  Oh, okay, so we have B.
+[2411.76 - 2413.52]  Oh, hands down.
+[2413.52 - 2415.12]  Third and final round.
+[2415.12 - 2416.88]  Execute.
+[2416.88 - 2421.40]  Number.
+[2421.40 - 2423.72]  Yes, 87, which is the letter?
+[2423.72 - 2426.12]  W, which spells?
+[2426.12 - 2428.80]  Bow, if you want to take your bow now.
+[2428.80 - 2430.96]  Ah, okay, here we go.
+[2430.96 - 2434.12]  You guys can keep those.
+[2434.12 - 2435.32]  Okay, thank you.
+[2435.32 - 2436.84]  All right, you guys can head back.
+[2436.84 - 2439.92]  Thank you to our volunteers here, very nicely done.
+[2439.92 - 2441.68]  We indeed spelled out bow.
+[2441.68 - 2445.84]  And that's just because we all standardized on representing information in exactly the
+[2445.84 - 2450.64]  same way, which is why when you type B-O-W on your phone or your computer, the recipients
+[2450.64 - 2452.36]  sees the exact same thing.
+[2452.36 - 2457.32]  But what's no worthy in this discussion is that you can't spell a huge number of words.
+[2457.32 - 2461.16]  Like, yeah, English, okay, we've got that covered, but odds are you're noticing, depending
+[2461.16 - 2465.92]  on your own background, what human languages you read or speak yourself, that a whole
+[2465.92 - 2468.12]  bunch of symbols might be missing from your keyboard.
+[2468.12 - 2471.16]  For instance, we have accented characters here, and a lot of Asian languages.
+[2471.16 - 2474.80]  There's so many more glyphs than we could have even fit in that cheat sheet of numbers
+[2474.80 - 2475.80]  and letters.
+[2475.80 - 2479.20]  And so, ASCII is not the only system that the world uses.
+[2479.20 - 2484.44]  It was one of the earliest, but we've moved on in modern times to a superset of ASCII that's
+[2484.44 - 2490.36]  generally known as UNICODE, and UNICODE uses so many more bits than ASCII that we even have
+[2490.36 - 2494.60]  room for all of these little things that we seem to extend constantly nowadays.
+[2494.60 - 2498.60]  These are obviously images that you might send with your phone or your computer, but they're
+[2498.60 - 2500.80]  technically characters.
+[2500.80 - 2504.88]  They're technically just patterns of zeros and ones that have similarly been standardized
+[2504.88 - 2510.80]  around the world to look a certain way, but this is an emoji keyboard in the sense that
+[2510.80 - 2512.80]  you're sending characters.
+[2512.80 - 2514.56]  You're not sending images per se.
+[2514.56 - 2519.00]  The characters are displayed as images, obviously, but really, these are just characters
+[2519.00 - 2523.72]  in a different font, and that font happens to be very colorful and graphical as well.
+[2523.72 - 2528.72]  So UNICODE, instead of using just seven or eight bits, which if you do the quick mental
+[2528.72 - 2534.36]  math, if ASCII only used seven or, let's say, eight bits, how many possible characters
+[2534.36 - 2537.20]  can you represent in ASCII alone?
+[2537.20 - 2538.20]  256.
+[2538.20 - 2541.88]  Because if we do that quick mental math, 2 to the eighth, 256 possibilities like that's it.
+[2541.88 - 2545.56]  That's enough for English, because you can cram all the uppercase letters, the lowercase
+[2545.56 - 2550.08]  letters, the numbers, and a whole bunch of punctuation as well, but it's not enough for certain
+[2550.08 - 2553.68]  other punctuation symbols, not to mention many other human languages.
+[2553.68 - 2559.32]  And so the UNICODE consortium, its charging life, has been to come up with a digital representation
+[2559.32 - 2565.34]  of all human language, past, present, and hopefully future, by using not just seven or
+[2565.34 - 2571.96]  eight bits, but maybe 16 bits per character, 24 bits, or even 32 bits per character.
+[2571.96 - 2576.04]  And per before, if you've got as many as 32 bits available to you, you can represent
+[2576.04 - 2579.40]  what like 4 billion characters in total.
+[2579.40 - 2583.16]  And that's just one of the reasons why these emoji have kind of exploded in popularity
+[2583.16 - 2584.16]  and availability.
+[2584.16 - 2587.76]  There's just so many darn patterns, like what else are we going to do with all of these
+[2587.76 - 2588.92]  zeros and ones.
+[2588.92 - 2593.80]  But more importantly, emoji have been designed to really represent people and places and
+[2593.80 - 2597.80]  things and emotions in a way that transcends human language.
+[2597.80 - 2600.60]  But even then, they're somewhat open to interpretation.
+[2600.60 - 2605.12]  In fact, here's a pattern of, I think, 32 zeros and ones.
+[2605.12 - 2606.96]  Guessing no one's going to do the quick mental math here.
+[2606.96 - 2610.88]  But this represents what decimal number, if we do, in fact, do out the math with that's
+[2610.88 - 2613.20]  being the ones place all the way over to the left.
+[2613.20 - 2617.56]  Well, that's the number 4,36,991,106.
+[2617.56 - 2618.84]  Who knows what that is?
+[2618.84 - 2622.96]  It's not A, and it's nothing near A, uppercase or lowercase.
+[2622.96 - 2627.92]  But it is among the most popular emoji that you might send typically on your phone, laptop
+[2627.92 - 2630.72]  or other device, namely this thing here.
+[2630.72 - 2635.60]  Face with tears of joy, which odds are you've received recently.
+[2635.60 - 2641.32]  But interestingly, even though many of you might have iPhones and C and send the same image,
+[2641.32 - 2644.88]  you'll notice that if you see a friend who's got Android or some other device, maybe you're
+[2644.88 - 2650.64]  using Meta's messenger program or telegram or some other messaging service, sometimes these
+[2650.64 - 2652.44]  emoji look a little bit different.
+[2652.44 - 2653.44]  Why?
+[2653.44 - 2659.28]  Because what a unicode has done is they decided they're so exist in emoji known as, excuse
+[2659.28 - 2662.12]  me, face with tears of joy.
+[2662.12 - 2666.68]  Then Apple and Google and Microsoft and others, they're sort of free to interpret that as they
+[2666.68 - 2667.68]  see fit.
+[2667.68 - 2671.96]  So what you see on the screen here is a recent version from iOS, Apple's operating system.
+[2671.96 - 2674.20]  Apple's version of the same looks a little something like this.
+[2674.20 - 2679.04]  And on telegram, if you have animations enabled, the same idea faced with tears of joy is
+[2679.04 - 2680.24]  actually animated.
+[2680.24 - 2684.08]  But it's the same pattern of zeros and ones in each case.
+[2684.08 - 2688.64]  But again, they each essentially have different graphical fonts to present to you what each
+[2688.64 - 2691.16]  of those images actually is.
+[2691.16 - 2692.40]  All right.
+[2692.40 - 2698.28]  So those are each, excuse me, images.
+[2698.28 - 2700.80]  So those are each images.
+[2700.80 - 2703.20]  How is the computer representing them though?
+[2703.20 - 2706.16]  At the end of the day, we've represented numbers.
+[2706.16 - 2707.72]  We've represented letters.
+[2707.72 - 2710.56]  But how about these things here colors?
+[2710.56 - 2716.88]  So how do we represent red or green or blue, not to mention every other color in between?
+[2716.88 - 2721.04]  At the end of the day, we only have one canvas at our disposal.
+[2721.04 - 2722.04]  Yeah.
+[2722.04 - 2724.60]  So integers is the exact same answer as before.
+[2724.60 - 2727.48]  We just need to agree on what number do we use for red?
+[2727.48 - 2728.64]  What do we use for green?
+[2728.64 - 2730.04]  What do we use for blue?
+[2730.04 - 2732.40]  And we can come up with some standardized pattern for this.
+[2732.40 - 2735.96]  In fact, one of those common techniques for doing this, and the common one of the most
+[2735.96 - 2740.92]  common ways to do this in the real world is to use a combination of three colors together,
+[2740.92 - 2744.36]  some amount of red, some amount of green, and some amount of blue.
+[2744.36 - 2748.20]  And mix them together to get most any color of the rainbow that you might want.
+[2748.20 - 2751.76]  This is sort of a picture of something I grew up with back in the day, where in middle
+[2751.76 - 2757.40]  school when we'd watch movies or some kind of show in class, we would kind of, the
+[2757.40 - 2759.24]  projector screen would be over here.
+[2759.24 - 2763.36]  This is an old school projector with three different lenses, one of which projects some
+[2763.36 - 2765.96]  amount of green, some amount of red, some amount of blue.
+[2765.96 - 2771.12]  And so long as the lenses are correctly oriented to all point at the same circle, or like
+[2771.12 - 2776.40]  rectangular region on the screen, you would see any number of colors coming to life in
+[2776.40 - 2777.40]  the old school video.
+[2777.40 - 2781.28]  I still remember all these years later, we would kind of sit and lean up against it because
+[2781.28 - 2784.44]  it was super warm and you could feel it was an easy way to fall asleep back in grade
+[2784.44 - 2785.44]  school.
+[2785.44 - 2790.36]  But we use the same fundamental color system nowadays as well, including in modern programs
+[2790.36 - 2791.36]  like Photoshop.
+[2791.36 - 2796.32]  So let's abstract that away, focus on just three colors, some amount of red, green, and
+[2796.32 - 2797.32]  blue.
+[2797.32 - 2801.12]  And let's propose for the sake of discussion that we want to mix together like a medium
+[2801.12 - 2805.20]  amount of red, a medium amount of green, and just a little bit of blue.
+[2805.20 - 2812.80]  For instance, let's propose that we'll use 72 amounts of red, 72 amounts, 73 amounts of
+[2812.80 - 2817.24]  green, or 33 amounts of blue, RGB.
+[2817.24 - 2818.24]  Now why these numbers?
+[2818.24 - 2823.40]  Well, in the context of ASCII, or UNICODE, which is just a superset thereof, what is this
+[2823.40 - 2824.40]  spell?
+[2824.40 - 2825.56]  Hi.
+[2825.56 - 2830.52]  But again, if you were instead to open a file containing these three numbers, or really
+[2830.52 - 2835.84]  these three bytes of bits in Photoshop, you would hope that they're going to be interpreted
+[2835.84 - 2842.76]  not as letters on the screen, but as some, the color of a dot on the screen instead.
+[2842.76 - 2848.16]  So it turns out that, in typically, when you have three of these numbers together, each
+[2848.16 - 2851.48]  of them is using a single byte, so 8 bits.
+[2851.48 - 2859.36]  So you can have 0 red, or 255 red, 0 green, or 255 green, or 0 to 255 of blue.
+[2859.36 - 2862.84]  So 0 is none, 255 is the max.
+[2862.84 - 2867.76]  So if we mix these together, imagine just like that projector, consolidating these three
+[2867.76 - 2872.04]  colors into one central point, anyone want to guess what you're going to get if you mix
+[2872.04 - 2876.20]  some red, some green, some blue in those amounts, and way back?
+[2876.20 - 2879.92]  Yeah, you're going to get a dark shade of yellow.
+[2879.92 - 2883.24]  I've brightened it up a little bit for the projector here, but you're going to get it roughly
+[2883.24 - 2884.24]  this shade of yellow.
+[2884.24 - 2887.96]  And we could play with these numbers all day long and get similar results if we want
+[2887.96 - 2890.56]  to represent different colors as well.
+[2890.56 - 2894.40]  And indeed, whether it's Photoshop or some other program, you can actually combine these
+[2894.40 - 2897.36]  amounts in all sorts of ratios to get different colors.
+[2897.36 - 2902.00]  So if you had 0, 0, 0, so no red, no green, no blue, take a guess as to what we're going
+[2902.00 - 2904.32]  to get to the color that's going to be in the computer.
+[2904.32 - 2906.76]  So it's going to be black, like the absence of all three of those colors.
+[2906.76 - 2911.84]  But if you mix the maximal amount of each of those, 255 red and green and blue, that's
+[2911.84 - 2913.16]  going to give you white.
+[2913.16 - 2917.32]  Now if any of you have made web pages before or used programs like Photoshop, you might
+[2917.32 - 2922.12]  have seen numbers like 0, 0 or FF long story short.
+[2922.12 - 2927.40]  That's just another base system for representing numbers between 0 and 255 as well.
+[2927.40 - 2931.28]  But we'll come back to that mid semester when we make some of our own filters in sort
+[2931.28 - 2935.24]  of an Instagram-like way manipulating images of our own.
+[2935.24 - 2938.48]  So where are these colors coming from or where can we actually see them?
+[2938.48 - 2941.72]  Well, here's just a picture of that same emoji, faced with tears of joy.
+[2941.72 - 2946.44]  If I kind of zoom in on that and maybe zoom in again, you can start to see if you blow
+[2946.44 - 2950.40]  it up enough or if you put your eyes close enough to the device sometimes, you can actually
+[2950.40 - 2953.20]  see individual dots or squares.
+[2953.20 - 2955.84]  These are generally known as pixels.
+[2955.84 - 2960.60]  And they're just the individual dots that collectively compose an image, which is to
+[2960.60 - 2964.84]  say that if each of these dots, which is part of the image, is going to be a distinct
+[2964.84 - 2969.88]  color, like this one's yellow, this one's brown, and then there's a bunch in between, well,
+[2969.88 - 2975.24]  you're using some number of bits to represent each of those pixels' colors.
+[2975.24 - 2980.40]  So if you imagine using the RGB system, that's 8 plus 8 plus 8 bits.
+[2980.40 - 2987.68]  So that's 24 bits or 3 bytes just to keep track of the color of each and every one of these
+[2987.68 - 2988.68]  dots.
+[2988.68 - 2994.40]  Now, if you think about having downloaded a jiff at some point, a ping, PNG file, a JPEG
+[2994.40 - 2999.44]  or any other file format, it's usually measured in what file size, like megabytes typically.
+[2999.44 - 3001.64]  That means millions of bytes, why?
+[3001.64 - 3005.92]  Because if it's a pretty big photograph or pretty big image, each of those dots takes
+[3005.92 - 3008.84]  up at least three bytes it would seem.
+[3008.84 - 3011.96]  And if you do out the math, if you've got thousands of dots, each of which uses three
+[3011.96 - 3017.16]  bytes, you're going to quickly get to megabytes, if not even larger, for things like, say,
+[3017.16 - 3018.16]  videos.
+[3018.16 - 3022.00]  It's just patterns of zeros and ones, and so long as the programmer knows what they're
+[3022.00 - 3026.04]  doing and tells the computer how to interpret those zeros and ones.
+[3026.04 - 3030.04]  And equivalently, so long as the software knows, look at these zeros and ones and interpret
+[3030.04 - 3036.92]  them as numbers or letters or colors, we should see what we intended to represent.
+[3036.92 - 3040.96]  All right, so that's colors and images.
+[3040.96 - 3043.80]  What about how many of you played with these little flipbooks as a kid, where they've
+[3043.80 - 3047.08]  got like a hundred different little pictures, and you flip through them really quickly, and
+[3047.08 - 3049.96]  you see what looks like animation in book form.
+[3049.96 - 3054.88]  Well, this is essentially a video, so therefore, what is a video, or how can you think of what
+[3054.88 - 3055.88]  a video is?
+[3055.88 - 3060.40]  It's just a whole bunch of images flying across the screen, either on paper or digitally
+[3060.40 - 3062.60]  nowadays on your phone or your laptop.
+[3062.60 - 3066.48]  And that's kind of nice, because we're sort of composing more interesting media now, based
+[3066.48 - 3068.40]  on these lower-level building blocks.
+[3068.40 - 3069.68]  And this is going to be thematic.
+[3069.68 - 3071.64]  We literally started with zeros and ones.
+[3071.64 - 3073.60]  We worked our way up to letters.
+[3073.60 - 3077.20]  We then worked our way up to sort of images and colors and those images.
+[3077.20 - 3081.88]  Now we're up at this level of hierarchy in terms of video, because what's a video, it's
+[3081.88 - 3088.08]  like 30 images per second flying across the screen, or maybe slightly fewer than that,
+[3088.08 - 3092.48]  that collectively tricks our mind into thinking we are seeing motion pictures.
+[3092.48 - 3096.20]  And that's the old school term for movies, but it literally is what it was.
+[3096.20 - 3100.88]  Motion pictures was, this film was showing you 30 pictures per second, and it looks like
+[3100.88 - 3105.84]  motion, even though you're just looking at images, much like this flip book, very quickly,
+[3105.84 - 3106.84]  one after the other.
+[3106.84 - 3108.24]  What about music?
+[3108.24 - 3111.08]  Well, how could you go about representing musical notes?
+[3111.08 - 3116.40]  If again, your only ingredients are zeros and ones.
+[3116.40 - 3120.40]  Even if you're not a musician, how do you represent music like that on the screen here?
+[3120.40 - 3121.40]  Yeah.
+[3121.40 - 3125.24]  Okay, so the frequency, like the tone that you're actually hearing from the device, what
+[3125.24 - 3128.92]  else might weigh in besides the frequency of the notes?
+[3128.92 - 3130.24]  Yeah.
+[3130.24 - 3133.68]  So the speed of the note, maybe the duration, like if you think about a physical piano,
+[3133.68 - 3137.76]  like how long you're holding the key down for, or not, what else?
+[3137.76 - 3141.64]  So the amplitude, maybe how loud, like how hard did you hit the keyboard to generate
+[3141.64 - 3142.64]  that sound?
+[3142.64 - 3146.48]  So let me propose at the risk of simplifying, we could represent each of these notes using
+[3146.48 - 3152.00]  three numbers, maybe zero to 255 or some other range that represents the frequency or the
+[3152.00 - 3155.36]  pitch of the note, the duration, and the loudness.
+[3155.36 - 3160.36]  And so long as the person receiving a file containing all of those zeros and ones knows
+[3160.36 - 3165.84]  how to interpret them three at a time, I bet you could share a musical file with someone
+[3165.84 - 3172.08]  else that they could hear in exactly the same way that you yourself intended.
+[3172.08 - 3177.28]  Let me pause here to see if there's any questions now, because we've already built our way up
+[3177.28 - 3181.16]  from zeros and ones now to video and sound.
+[3181.16 - 3182.48]  Yeah, in front.
+[3182.48 - 3189.00]  How does the computer know the difference between what the letter, like 65 would be, and
+[3189.00 - 3190.60]  then what the number is?
+[3190.60 - 3194.60]  So how does the computer distinguish between the letter 65 and the number 65?
+[3194.60 - 3195.80]  It's context dependent.
+[3195.80 - 3200.92]  So put simply, and we'll see this as early as next week, the programmer tells the computer
+[3200.92 - 3206.96]  how to display the information, either as a number or a letter, or equivalently once programmed,
+[3206.96 - 3213.96]  the software knows that when it opens a .gif file or .jpeg or something else to interpret
+[3213.96 - 3220.96]  those zeros and ones as colors, instead of as .docx for a Microsoft Word file or the like.
+[3220.96 - 3221.96]  Other questions?
+[3221.96 - 3223.96]  On any of these representations?
+[3223.96 - 3224.96]  Yeah, in front.
+[3224.96 - 3225.96]  Yeah, in front.
+[3225.96 - 3229.96]  And over like the base 10, base 10, like what is the base 10?
+[3229.96 - 3232.48]  Sure, so can we go on base 10 and base 2?
+[3232.48 - 3235.96]  So base 10 is like literally the numbers you and I use every day.
+[3235.96 - 3240.88]  It's base 10 in the sense that you have 10 digits at your disposal, 0 through 9, and
+[3240.88 - 3246.00]  any numbers you want to represent in the real world must be composed using 0 through 9.
+[3246.00 - 3249.52]  The binary system, or base 2, is fundamentally the same.
+[3249.52 - 3252.72]  It's just the computer doesn't have access to 2 through 9.
+[3252.72 - 3254.84]  It only has access to 0 and 1.
+[3254.84 - 3260.40]  But much like the light bulbs I was displaying here, you can simply ascribe different weights
+[3260.40 - 3265.16]  to each of the digits, so that instead of it being as much as the ones place, the tens place
+[3265.16 - 3269.24]  and the hundreds place, if we more modestly say the ones place, the twos place, the spores
+[3269.24 - 3275.16]  place, we can use the same system in binary, you might need to use more digits to account
+[3275.16 - 3279.16]  as high, because in 255 you can just write 255.
+[3279.16 - 3280.88]  That's three digits in decimal.
+[3280.88 - 3286.08]  But in binary we've seen you need to use eight such digits, which is more, but it's still
+[3286.08 - 3291.16]  much better than you, which would have had 255 light bulbs on instead.
+[3291.16 - 3298.36]  Is binary and base 2 the same thing?
+[3298.36 - 3299.44]  Yes.
+[3299.44 - 3304.08]  Just like base 10 and decimal are the same thing as well, and unary and base 1 are the same
+[3304.08 - 3305.48]  thing as well.
+[3305.48 - 3306.48]  All right.
+[3306.48 - 3310.36]  Let me just stipulate that even though we took this tour quickly, at the end of the day,
+[3310.36 - 3312.24]  computers only have 0's and 1's at their disposal.
+[3312.24 - 3317.72]  So again, the answer to any question is to how can we represent x is going to somehow
+[3317.72 - 3322.92]  involve permuting those 0's and 1's into patterns or equivalently into the numbers that
+[3322.92 - 3324.24]  they represent.
+[3324.24 - 3328.36]  But if we now have a way to represent all inputs in the world, be it letters, numbers,
+[3328.36 - 3333.16]  images, videos, anything else, and get output from some problem solving process, like
+[3333.16 - 3334.88]  how do we actually solve problems?
+[3334.88 - 3337.56]  Well, the secret sauce in the middle here is another term that you've probably heard in
+[3337.56 - 3342.88]  the real world nowadays, which is that of algorithm, step by step instructions for solving
+[3342.88 - 3344.08]  some problem.
+[3344.08 - 3348.48]  So this ultimately is what computer science really is about, too, is not just representing
+[3348.48 - 3352.76]  information, but somehow processing it, doing something interesting with it to actually
+[3352.76 - 3357.60]  solve the problem that you've been provided as input, so you can output the correct answer.
+[3357.60 - 3362.48]  Now there's all sorts of algorithms implemented in our phones and in our Macs and PCs, and
+[3362.48 - 3363.84]  that's all software is.
+[3363.84 - 3370.60]  It's an implementation in code, be it C++ or Java or anything else, other languages exist
+[3370.60 - 3375.80]  to, in code that the computer understands, but it's still just step by step instructions.
+[3375.80 - 3379.76]  And among the things we'll learn in CS50 is how to express yourself in different ways
+[3379.76 - 3384.32]  to solve problems not only in different languages, but using different methodologies as well.
+[3384.32 - 3387.68]  Because as we'll see, among the reasons we introduced these several languages is you don't
+[3387.68 - 3392.84]  just learn more and more languages that allow you to solve the same problems, different languages
+[3392.84 - 3397.76]  will allow you to solve different problems and even save you time by being better tools
+[3397.76 - 3399.08]  for the job.
+[3399.08 - 3404.04]  So here for instance, an iPhone is maybe a bunch of contacts, which is presumably familiar,
+[3404.04 - 3407.88]  where we might have a whole bunch of friends and family and whatnot alphabetized by first
+[3407.88 - 3408.88]  name or last name.
+[3408.88 - 3412.16]  And suppose we want to find one such person like John Harvard, who's number here, might
+[3412.16 - 3416.04]  be plus one, nine, four, nine, four, six, eight, two, seven, five, oh, feel free to call
+[3416.04 - 3417.96]  or text him some time.
+[3417.96 - 3420.00]  This is the goal of this problem.
+[3420.00 - 3425.20]  If we have our contacts app, and I start typing in John's name by first name or last name,
+[3425.20 - 3430.00]  the autocomplete nowadays kicks in and it somehow filters the list down from my 10 friends
+[3430.00 - 3435.32]  or 100 friends or 1000 friends into just the single directory entry that matches.
+[3435.32 - 3442.40]  So here too, back in the days of RGNB projectors, we had phone books like this here too.
+[3442.40 - 3445.96]  I'm pleased to say thanks to our friend Alexis, the largest phone book that we've used
+[3445.96 - 3447.72]  for this demonstration.
+[3447.72 - 3451.76]  This is an old school phone book that's essentially the same thing as our contacts app or address
+[3451.76 - 3456.64]  book nowadays, whereby I've got a whole bunch of names and numbers alphabetically sorted
+[3456.64 - 3460.64]  by first name or last name, whatever, and corresponding to each of those as a number.
+[3460.64 - 3465.28]  So back in the day, and frankly, even nowadays in your phones, how do you go about finding
+[3465.28 - 3467.80]  someone in a phone book or your contacts app?
+[3467.80 - 3471.80]  Well, you could very not evenly just start at the beginning and look down and just turn
+[3471.80 - 3475.88]  one page at a time looking for John Harvard in this case.
+[3475.88 - 3481.24]  Now so long as I'm paying attention, this step by step process will get me to John Harvard,
+[3481.24 - 3486.40]  like this is a correct algorithm, even though you might kind of object to how I'm doing
+[3486.40 - 3487.40]  this.
+[3487.40 - 3488.40]  Why?
+[3488.40 - 3490.20]  What's bad about this algorithm?
+[3490.20 - 3491.20]  It's just slow.
+[3491.20 - 3492.20]  I mean, this is crazy slow.
+[3492.20 - 3495.68]  If there's like a thousand pages in this phone book, which looks like there are, like this
+[3495.68 - 3499.52]  could take me as many as a thousand pages or maybe he's roughly in the middle, like 500
+[3499.52 - 3500.92]  pages, like that's crazy.
+[3500.92 - 3504.28]  That's really rather slow, especially if I'm going to do this again and again.
+[3504.28 - 3506.20]  Well, what if I do it a little smarter?
+[3506.20 - 3511.76]  I've sort of learned how to count two at a time, so two, four, six, eight, ten, twelve,
+[3511.76 - 3513.28]  fourteen, sixteen, eighteen.
+[3513.28 - 3517.28]  Again, if I'm paying attention, I'll get there twice as fast because I'm counting two
+[3517.28 - 3521.64]  at a time, but is that algorithm step by step correct?
+[3521.64 - 3524.92]  And I'm seeing no, but why?
+[3524.92 - 3526.48]  I might skip over John Harvard.
+[3526.48 - 3531.08]  So just by bad luck and kind of with 50-50 probability, he's going to be sandwiched between
+[3531.08 - 3532.08]  two of the pages.
+[3532.08 - 3534.48]  Now, I don't have to abort this algorithm altogether.
+[3534.48 - 3538.60]  I could just, as soon as I get past the J section, if we're doing it by first name, I
+[3538.60 - 3542.64]  could just double back one page and just make sure that I haven't missed him.
+[3542.64 - 3547.92]  So it's recoverable, and this algorithm therefore is sort of twice as fast, mmm, plus one extra
+[3547.92 - 3549.24]  step maybe, to double back.
+[3549.24 - 3554.08]  But that's arguably otherwise a bug or mistake in the algorithm if I don't fix it intelligently.
+[3554.08 - 3555.32]  But what do we do back in the day?
+[3555.32 - 3557.76]  And what does your iPhone or Android phone do?
+[3557.76 - 3562.64]  What they typically do is they go roughly to the middle, look physically or virtually down,
+[3562.64 - 3564.44]  they see, oh, I'm in the M section.
+[3564.44 - 3566.72]  And so which side is John Harvard to?
+[3566.72 - 3568.64]  To the left or to the right?
+[3568.64 - 3571.44]  So he's to the left, so I couldn't literally now.
+[3571.44 - 3574.44]  Jesus Christ.
+[3574.44 - 3581.44]  We talked about this before class, and this might be more, oh, my God.
+[3581.44 - 3582.44]  There we go.
+[3582.44 - 3584.44]  We can tear the problem in half.
+[3584.44 - 3585.44]  Thank you.
+[3585.44 - 3590.76]  It's been a while.
+[3590.76 - 3592.16]  We can tear the problem in half.
+[3592.16 - 3597.80]  We know that John Harvard is to the left, so I can throw half of the problem away, if
+[3597.80 - 3603.48]  dramatically, such that I'm now going to find a thousand page problem to 500 pages instead.
+[3603.48 - 3604.48]  What now can I do?
+[3604.48 - 3607.08]  I can go roughly to the middle here, and maybe I'm in the E section.
+[3607.08 - 3611.08]  So I went a little too far back to the left, but I kept it simple and I just divided so
+[3611.08 - 3612.92]  that I can conquer this problem, if you will.
+[3612.92 - 3616.32]  And if I'm in the E section now, it's John Harvard to the left or to the right.
+[3616.32 - 3618.32]  To the right, so I can get...
+[3618.32 - 3624.40]  tear the problem in half.
+[3624.40 - 3626.24]  And now, thank you.
+[3626.24 - 3628.56]  So now John Harvard, again, is going to be in this half.
+[3628.56 - 3629.76]  I can throw this half away.
+[3629.76 - 3634.06]  So now I've gone from a thousand to 500 to 250, and I can repeat, repeat, repeat, down to
+[3634.06 - 3636.84]  125, half of that, half of that, half of that, half of that.
+[3636.84 - 3639.76]  Until I'm left with, finally, just a single page.
+[3639.76 - 3644.04]  And John Harvard is hopefully now on this page, such that I can call him, or not at all,
+[3644.04 - 3646.28]  at which point this is all sort of for naught.
+[3646.28 - 3651.40]  But what's powerful about each of those algorithms is that they're sort of good, better, and best.
+[3651.40 - 3655.60]  They all get the job done conditional on the second one, having that little fix, just
+[3655.60 - 3658.52]  to make sure I don't miss John Harvard between two pages.
+[3658.52 - 3663.80]  But they're fundamentally different in their efficiency and the quality of their design.
+[3663.80 - 3667.12]  And this is really representative of one of the embassies of a class like this.
+[3667.12 - 3671.92]  It's not just about writing correct code or getting the job done, but doing it well and
+[3671.92 - 3677.52]  doing it quickly, using the least amount of CPU or computing resources, using the minimum
+[3677.52 - 3682.04]  amount of RAM, using the fewest number of people, using the least amount of money, whatever
+[3682.04 - 3686.00]  your constrained resource is, solving a problem better.
+[3686.00 - 3693.00]  So that first algorithm, step by step instructions, was all about doing something like this, whereby
+[3693.00 - 3699.16]  the first algorithm, if we plot things on a grid like this, we have on the x-axis a representation
+[3699.16 - 3700.52]  of the size of the problem.
+[3700.52 - 3703.40]  So this would mean small problem, like zero pages.
+[3703.40 - 3705.88]  This would mean big problem, like a thousand pages.
+[3705.88 - 3709.00]  And then the y or vertical axis, we have some measurement of time.
+[3709.00 - 3713.44]  So this is the number of seconds, or the number of page turns, whatever your metric actually
+[3713.44 - 3714.12]  is.
+[3714.12 - 3716.40]  So this would be not much time at all.
+[3716.40 - 3718.44]  So fast, this would be a lot of time.
+[3718.44 - 3719.44]  So slow.
+[3719.44 - 3722.92]  So what's the relationship if we just roughly draw these three algorithms?
+[3722.92 - 3725.12]  Well, the first one is technically a straight line.
+[3725.12 - 3729.24]  And we'll describe that as n, the slope is n, because if you think of n as a number for
+[3729.24 - 3732.48]  the number of pages, well, there's a one-to-one relationship.
+[3732.48 - 3737.00]  And the first algorithm, as to how many times I have to turn the page, based on how many
+[3737.00 - 3738.48]  pages there actually is.
+[3738.48 - 3740.20]  And you can think about this in the extreme.
+[3740.20 - 3744.68]  If I was looking for someone whose name started with z, I might have to go through like a thousand
+[3744.68 - 3748.36]  darn pages to get to that person whose name started with z.
+[3748.36 - 3751.40]  And unless again, I do something hackish and just kind of cheat and go to the end.
+[3751.40 - 3755.04]  If we execute these algorithms again and again, the same way, that's going to be pretty
+[3755.04 - 3755.88]  slow.
+[3755.88 - 3760.96]  But the second algorithm was pretty much twice as fast, plus that one extra step potentially.
+[3760.96 - 3764.92]  But it's still a straight line, because if there's a thousand pages, and I'm dividing the
+[3764.92 - 3769.48]  problem, I'm doing two pages at a time, well, that's like n divided by two steps, plus
+[3769.48 - 3770.96]  one give or take.
+[3770.96 - 3774.48]  But it's still a straight line because, but it's still better.
+[3774.48 - 3778.84]  Notice, if this is the size of the problem, a thousand pages, for instance, will notice
+[3778.84 - 3783.92]  that the first algorithm took literally twice as much time as the second algorithm.
+[3783.92 - 3785.52]  So we're doing better already.
+[3785.52 - 3789.20]  But the third algorithm, fundamentally, is going to look something like this.
+[3789.20 - 3793.60]  And if you remember your logarithm, so to speak, sort of the opposite of an exponential,
+[3793.60 - 3799.64]  this curve is so much lower and flatter, if you will, than either of these two.
+[3799.64 - 3803.84]  Mathematically, more on this another time, the slope is going to be like log base two of n,
+[3803.84 - 3805.64]  or just logarithmic in nature.
+[3805.64 - 3809.80]  But what it means is that it's growing very, very, very slowly.
+[3809.80 - 3810.80]  It's still going up.
+[3810.80 - 3814.56]  It's never going to flat line and go perfectly horizontal, but it goes up very slowly.
+[3814.56 - 3818.88]  So if you think about two towns nearby, like Cambridge, on this side of the river, and
+[3818.88 - 3822.56]  the town of Austin, on the other, suppose that they still have phone books like this one,
+[3822.56 - 3825.20]  and they merge their phone books for whatever reason.
+[3825.20 - 3829.72]  So overnight, we go from a thousand-page phone book to a 2000-page phone book.
+[3829.72 - 3834.12]  The first algorithm is going to take literally twice as long as well the second one, because
+[3834.12 - 3836.96]  we're only going through it one or two pages at a time.
+[3836.96 - 3842.04]  But if the phone book size doubles from this year, for instance, to next year, you can kind
+[3842.04 - 3847.60]  of, in your mind, I think about the green line, it's not going to go up that much higher.
+[3847.60 - 3848.60]  Why?
+[3848.60 - 3853.84]  Well, practically speaking, even if the phone book becomes 2000 pages long, well, how many
+[3853.84 - 3859.08]  more times do you have to tear or divide that problem in half?
+[3859.08 - 3863.52]  Just one, because you're taking a thousand-page byte out of it, or 500, then a 250, you're
+[3863.52 - 3868.16]  taking much bigger bytes out of it than just one or two at a time.
+[3868.16 - 3872.96]  And so what computer science and what algorithms and what good design is about is figuring
+[3872.96 - 3878.80]  out what is the logic via which you can solve problems not only correctly, but efficiently
+[3878.80 - 3880.00]  as well.
+[3880.00 - 3882.48]  And that then gives us these things called algorithms.
+[3882.48 - 3887.08]  And when it comes time to code, which we're about to do too, code is just an implementation
+[3887.08 - 3890.28]  and a language the computer understands of an algorithm.
+[3890.28 - 3894.36]  Now this assumes that we've come up with some digital way that is to say zero in one
+[3894.36 - 3897.60]  based way to represent names and numbers.
+[3897.60 - 3898.80]  But honestly, we already did that.
+[3898.80 - 3902.72]  We came up with a ASCII and then UNICode to represent the names.
+[3902.72 - 3904.48]  Representing numbers is even easier than that.
+[3904.48 - 3906.12]  That's really where we started.
+[3906.12 - 3910.96]  So code is just about taking as input some standardized representation of names and numbers
+[3910.96 - 3912.24]  and spitting out answers.
+[3912.24 - 3915.36]  And that's truly what iOS and Android are doing.
+[3915.36 - 3920.52]  When you start doing autocomplete, they could be searching from the top to the bottom, which
+[3920.52 - 3923.68]  is fine if you've only got a few friends and family in the phone.
+[3923.68 - 3927.48]  But if you've got a thousand or if you've got ten thousand or if it's not a phone book
+[3927.48 - 3930.28]  anymore, it's some database with lots and lots of data.
+[3930.28 - 3935.44]  Well, it stands to reason that it'd be nice maybe if the computer kept it all alphabetized,
+[3935.44 - 3939.52]  just like that book and jumped to the middle, then the middle of the middle, then the middle
+[3939.52 - 3941.16]  of the middle of the middle, and so forth.
+[3941.16 - 3942.16]  Why?
+[3942.16 - 3948.16]  Because the speed is going to be much, much faster, logarithmic in nature and not linear,
+[3948.16 - 3949.16]  so to speak, in nature.
+[3949.16 - 3951.12]  But we'll revisit those topics as well.
+[3951.12 - 3956.60]  And for now, before we get into actual code, let's talk for a moment about pseudocode.
+[3956.60 - 3958.84]  So pseudocode is not one formal thing.
+[3958.84 - 3962.36]  Every human will come up with their own way of representing pseudocode.
+[3962.36 - 3966.88]  It's an English-like or human-like formulation of step-by-step instructions, just using
+[3966.88 - 3970.84]  Terce correct English or whatever human language.
+[3970.84 - 3974.92]  So for instance, if I want to translate what I did somewhat intuitively with that phone
+[3974.92 - 3978.60]  book by just dividing and half, dividing and half into step-by-step instructions, I could
+[3978.60 - 3983.40]  hand you, or now it is like a robot or something like that, well step one was essentially to
+[3983.40 - 3985.52]  pick up the phone book, which I did.
+[3985.52 - 3989.76]  Step two was I open to the middle of the phone book in the third and final algorithm.
+[3989.76 - 3992.36]  Step three was look at the page, as I did.
+[3992.36 - 3996.08]  Step four got a little more interesting, even though I didn't verbalize this presumably,
+[3996.08 - 4001.48]  I was asking myself a question, if the person I'm looking for, John Harvard is on the page,
+[4001.48 - 4004.52]  then I would have called him right then.
+[4004.52 - 4009.72]  But if you weren't on the page, if you instead were earlier in the book, as did happen, well
+[4009.72 - 4011.88]  then I'm going to go to the left, so to speak.
+[4011.88 - 4016.24]  But more methodically, I'm going to open to the middle of the left half of the book, then
+[4016.24 - 4019.92]  I'm going to go back to line three.
+[4019.92 - 4020.92]  That's interesting.
+[4020.92 - 4023.96]  We'll come back to that in a moment, but else if the person is later in the book, I'm going
+[4023.96 - 4030.36]  to open to the middle of the right half of the book, and then go back to line three.
+[4030.36 - 4031.64]  Now let's pause here.
+[4031.64 - 4033.36]  Why do I keep going back to line three?
+[4033.36 - 4040.20]  This would seem to get me doing the same thing forever, endlessly, but not quite.
+[4040.20 - 4041.20]  Why?
+[4041.20 - 4050.68]  Yeah, so because I am dividing the problem in half, for instance, on line six or line
+[4050.68 - 4054.56]  nine, implicitly, just based on how I've written this, the problem's getting smaller and
+[4054.56 - 4055.88]  smaller and smaller.
+[4055.88 - 4059.36]  It's fine if I keep doing the same logic again and again because if the problem's getting
+[4059.36 - 4063.68]  smaller, eventually it's going to bottom out and I'm going to have just one person on
+[4063.68 - 4066.96]  that page that I want to call, and so the algorithm's done.
+[4066.96 - 4070.96]  But there is a perverse corner case, if you will, and this is where it's ever more important
+[4070.96 - 4075.76]  to be precise when writing code and anticipate what could go wrong.
+[4075.76 - 4080.96]  I should probably ask one more question in this code, not just these three.
+[4080.96 - 4085.16]  What might that question be?
+[4085.16 - 4086.16]  Yeah.
+[4087.16 - 4091.44]  Yeah, so if John Harvard is not in the book, there's this corner case where, what if I'm
+[4091.44 - 4094.64]  just wasting my time entirely and I get to the end of the phone book and John Harvard's
+[4094.64 - 4096.60]  not there, what should the computer do?
+[4096.60 - 4099.84]  Well, as an aside, if you've ever been using your Mac or PC or phone and the thing just
+[4099.84 - 4103.60]  freezes or like the stupid little beach ball starts spinning or something like that and
+[4103.60 - 4105.28]  you're like, what is going on?
+[4105.28 - 4109.52]  Some human at Google or Microsoft or Apple or the like, made a mistake.
+[4109.52 - 4115.36]  They forgot, for instance, that forth uncommon but possible situation wherein if they don't
+[4115.36 - 4119.68]  tell the computer how to handle it, the computer is effectively going to freak out and do something
+[4119.68 - 4123.84]  undefined like just hang or reboot or do something else.
+[4123.84 - 4127.76]  So we do want to add this, else, quit altogether.
+[4127.76 - 4132.44]  So you have well defined behavior and truly think that the next time your computer or phone
+[4132.44 - 4137.60]  spontaneously reboots or dies or does something wrong, it's probably not your fault per say.
+[4137.60 - 4141.28]  It's some other human elsewhere did not write correct code.
+[4141.28 - 4144.12]  They didn't anticipate cases like these.
+[4144.12 - 4145.88]  And now let's use some terminology here.
+[4145.88 - 4149.92]  There's some salient ideas that we're going to see in scratch and see and Python and these
+[4149.92 - 4152.28]  other languages I alluded to earlier.
+[4152.28 - 4156.68]  Everything I've just highlighted here, henceforth, we're going to think of as functions.
+[4156.68 - 4162.00]  Functions are verbs or actions that really get some small piece of work done for you.
+[4162.00 - 4164.04]  Functions are verbs or actions.
+[4164.04 - 4167.16]  Here though highlighted is the beginning of what we'll call conditionals.
+[4167.16 - 4169.04]  Conditionals like a fork in the road.
+[4169.04 - 4170.04]  Do I go this way?
+[4170.04 - 4172.40]  Do I go this way or some other way altogether?
+[4172.40 - 4175.28]  How do you decide what road to go down?
+[4175.28 - 4179.80]  We're going to call these questions, you ask yourself, Boolean expressions, named after
+[4179.80 - 4185.16]  mathematician Boo, and a Boolean expression is just a question that has a yes or no answer,
+[4185.16 - 4189.56]  or a true or false answer, or a one or zero answer.
+[4189.56 - 4193.12]  It's a binary state, yes or no, typically.
+[4193.12 - 4197.36]  Otherwise we have this go back to, go back to, which is what we're generally calling
+[4197.36 - 4201.84]  a loop, which somehow induces cyclical behavior again and again.
+[4201.84 - 4206.20]  Those functions and those conditionals, Boolean expressions and loops and a few other concepts
+[4206.20 - 4211.40]  are pretty much what will underlie all of the code that we write, whether it is in scratch,
+[4211.40 - 4214.12]  C, or something else altogether.
+[4214.12 - 4220.92]  We need to get to that point, and in fact, let's go and infer what this program here does.
+[4220.92 - 4225.20]  The end of the day, computers only understand zeros and ones, so I claim here is a program
+[4225.20 - 4226.80]  of zeros and ones.
+[4226.80 - 4230.80]  What does it do?
+[4230.80 - 4235.60]  We can spend all day converting all of these zeros and ones to numbers, but they're not
+[4235.60 - 4237.36]  going to be numbers if it's code.
+[4237.36 - 4239.56]  What do you think?
+[4239.56 - 4240.56]  That's amazing.
+[4240.56 - 4245.36]  It does, in fact, print Hello World.
+[4245.36 - 4249.04]  So no one, except maybe you and me and a few others in the room, should know, and that's
+[4249.04 - 4251.64]  probably guess admittedly or advancing on the slide.
+[4251.64 - 4252.64]  But why is that?
+[4252.64 - 4257.40]  Well, it turns out that not only do computer standardized information, data, like numbers
+[4257.40 - 4261.48]  and letters and colors and other things, they also standardize instructions.
+[4261.48 - 4267.04]  And so if you've heard of companies like Intel or AMD or Nvidia or others, among the things
+[4267.04 - 4273.24]  they do is they decide as a company what pattern of zeros and ones shall represent what functionality.
+[4273.24 - 4275.20]  And it's very low level functionality.
+[4275.20 - 4280.00]  Those companies and others decide that some pattern of zeros and ones means add two numbers
+[4280.00 - 4282.96]  together or subtract or multiply.
+[4282.96 - 4287.20]  Another pattern might mean load information from the computer's hard drive into memory.
+[4287.20 - 4289.52]  Another might mean store it somewhere else.
+[4289.52 - 4292.40]  Another might mean print something out to the screen.
+[4292.40 - 4295.92]  So nested somewhere in here and admittedly I have no idea which pattern I'll fan because
+[4295.92 - 4300.64]  it's not interesting enough to go figure it out at this level, says print.
+[4300.64 - 4305.04]  And somewhere in there, like this gentleman proposed, I bet we could find the representation
+[4305.04 - 4312.28]  of H, which was 72 and E and L and L and O and everything that composes Hello World.
+[4312.28 - 4315.82]  Because this just turns out in programming circles, the very first program that students
+[4315.82 - 4318.88]  typically write is that of Hello World.
+[4318.88 - 4323.36]  Now this one here is written in a much more intelligible way.
+[4323.36 - 4326.84]  Even if you're not a programmer, odds are if I asked you, what does this program do?
+[4326.84 - 4331.60]  You would have said, Hello World, even though there's a lot of clutter here.
+[4331.60 - 4335.28]  Like no idea what this is until next week, int main void, that looks cryptic.
+[4335.28 - 4338.28]  There's these weird curly braces which we rarely use in the real world.
+[4338.28 - 4341.68]  But at least I understand a few words like Hello in World.
+[4341.68 - 4345.80]  And this is kind of familiar print F, but it's not print, but it's probably the same thing.
+[4345.80 - 4349.64]  So here too is an example of this hierarchy back in the day.
+[4349.64 - 4355.04]  In the earliest days of computers, humans were writing code by representing zeros and ones.
+[4355.04 - 4357.92]  If you've ever heard your parents talk about punch cards or the like, they're effectively
+[4357.92 - 4361.96]  representing patterns that tell the computer what to do or what to represent.
+[4361.96 - 4363.56]  Like literally holes and paper.
+[4363.56 - 4368.20]  Well pretty quickly early on, this got really tedious, only writing code at such a low level.
+[4368.20 - 4369.80]  So someone decided, you know what?
+[4369.80 - 4371.20]  I'm going to put in the effort.
+[4371.20 - 4374.64]  I'm going to figure out what patterns of zeros and ones I can put together.
+[4374.64 - 4381.60]  So is to be able to convert something more user friendly to those zeros and ones.
+[4381.60 - 4385.00]  And as a teaser for next week, that person invented the first compiler.
+[4385.00 - 4388.36]  A compiler is just a program that translates one language to another.
+[4388.36 - 4392.04]  And more moderately, this is a language called C, which will spend a few weeks on together
+[4392.04 - 4395.20]  because it's so fundamental to how the computer works.
+[4395.20 - 4398.56]  Even this is going to get tedious by like week six of the class.
+[4398.56 - 4399.64]  And this is going to get stupid.
+[4399.64 - 4400.60]  This is going to get annoying.
+[4400.60 - 4401.84]  This is going to get cryptic.
+[4401.84 - 4406.12]  We're just going to write print hello on the screen in order to use a different language
+[4406.12 - 4407.12]  called Python.
+[4407.12 - 4408.12]  Why?
+[4408.12 - 4413.20]  Because someone wrote in C a program that can convert Python.
+[4413.20 - 4414.20]  This is a white lie.
+[4414.20 - 4418.32]  2C, which can then be converted to zeros and ones and so forth.
+[4418.32 - 4422.16]  So when computing, there's this principle of abstraction where we start with the basics.
+[4422.16 - 4426.44]  And thank God we can all trust that someone else solved these really hard problems way
+[4426.44 - 4427.76]  long ago.
+[4427.76 - 4429.84]  Then they wrote programs to make it easier.
+[4429.84 - 4434.84]  You can now code like I did with the chatbot to make things even easier.
+[4434.84 - 4435.84]  Why?
+[4435.84 - 4440.48]  Because OpenAI and other companies have abstracted away a lot of the lower level implementation
+[4440.48 - 4441.48]  details.
+[4441.48 - 4443.24]  And that's where I think this stuff gets really exciting.
+[4443.24 - 4447.84]  We can stand on the shoulders of others so long as we know how to use and assemble these
+[4447.84 - 4449.56]  kinds of building blocks.
+[4449.56 - 4451.92]  And speaking of building blocks, let's start here.
+[4451.92 - 4455.48]  Now odds are some of you might have started here in like grade school playing with scratch.
+[4455.48 - 4458.44]  And it's great for like after school programs learning how to program.
+[4458.44 - 4462.88]  We probably used it in this language to make games and graphics and just maybe playful
+[4462.88 - 4464.08]  art or the like.
+[4464.08 - 4468.36]  But in scratch, which is a graphical programming language designed about 20 years ago from our
+[4468.36 - 4473.36]  friends down the road at MIT's Media Lab, it represents pretty much everything we're going
+[4473.36 - 4479.68]  to be doing fundamentally over the next several weeks in more modern languages like C and
+[4479.68 - 4481.92]  Python, more textual languages, if you will.
+[4481.92 - 4486.72]  I bet I could ask the group here, what does this program do when you click a green flag?
+[4486.72 - 4489.72]  Well, it says hello world on the screen.
+[4489.72 - 4493.44]  Because with scratch, you have the ability to express yourself with functions and loops
+[4493.44 - 4495.28]  and conditionals and all of this.
+[4495.28 - 4498.64]  But by using drag and drop puzzle pieces.
+[4498.64 - 4500.16]  So what we're about to do is this.
+[4500.16 - 4503.08]  We're going to go on my screen to scratch.mit.edu.
+[4503.08 - 4504.80]  It's a browser-based programming environment.
+[4504.80 - 4509.44]  We're only going to spend one week really a few days in CS50 on this language.
+[4509.44 - 4513.72]  But the overarching goal is to one, make sure everyone's comfortable applying some of these
+[4513.72 - 4517.60]  building blocks and actually developing something that's interesting and visual and audio
+[4517.60 - 4518.60]  as well.
+[4518.60 - 4523.44]  But to also give us some visuals that we can rely on and fall back on when all of those
+[4523.44 - 4528.88]  curly braces and parentheses and sort of stupid syntax comes back, that's necessary in many
+[4528.88 - 4535.12]  languages, but can very quickly become a distraction early on from the interesting and useful ideas.
+[4535.12 - 4537.36]  So what we're about to see is this in a browser.
+[4537.36 - 4540.88]  This is the scratch programming environment and there's a few different parts of this world.
+[4540.88 - 4543.44]  This is the blocks palette, so to speak.
+[4543.44 - 4548.28]  That is to say there's a bunch of puzzle pieces or building blocks that represent functions
+[4548.28 - 4552.56]  and conditionals and loops and other such constructs.
+[4552.56 - 4556.00]  There's going to be the programming area here where you can actually write your code by
+[4556.00 - 4558.16]  dragging and dropping these puzzle pieces.
+[4558.16 - 4564.12]  There's a whole world of sprites here by default scratches and is a cat by design, but you
+[4564.12 - 4568.36]  can make scratch look like a dog or bird, a garbage can, or anything else as we'll soon
+[4568.36 - 4569.36]  see.
+[4569.36 - 4571.68]  This is the world in which scratch itself lives.
+[4571.68 - 4576.32]  So scratch can go up, down, left, right, and generally be animated within that world.
+[4576.32 - 4579.92]  For the curious kind of like high school geometry class, there's sort of this x, y plane
+[4579.92 - 4582.28]  here, so 0, 0 would be in the middle.
+[4582.28 - 4584.04]  0, 180 is here.
+[4584.04 - 4587.24]  0, negative 180 is here.
+[4587.24 - 4589.08]  Negative 240, 0 is here.
+[4589.08 - 4590.60]  And positive 240 is here.
+[4590.60 - 4594.04]  Generally, you don't need to worry about the numbers, but they exist so that when you
+[4594.04 - 4600.60]  say up or down, you can actually tell the program, go up one pixel or 10 pixels or 100 pixels
+[4600.60 - 4604.76]  so that you have some definition of what this world actually is.
+[4604.76 - 4607.28]  All right, so let's actually put this to the test.
+[4607.28 - 4614.88]  Let me go ahead here and flip over to, in just a moment, the actual scratch website, whereby
+[4614.88 - 4619.68]  I'm going to have on my screen in just a moment, that same user interface, once I've logged
+[4619.68 - 4624.24]  in, that via which I can actually write some code of my own.
+[4624.24 - 4627.44]  Let me go ahead and zoom in on the screen a little bit here, and let's make the simplest
+[4627.44 - 4628.76]  of these programs first.
+[4628.76 - 4631.00]  Maybe a program that simply says hello world.
+[4631.00 - 4634.88]  Now at a glance, it's kind of overwhelming how many puzzle pieces there are, and honestly,
+[4634.88 - 4638.12]  even over 20 years, I've never used them all, and MIT occasionally adds to it.
+[4638.12 - 4642.48]  But the point is that they're color coded to resemble the type of functionality that
+[4642.48 - 4646.12]  they offer, and also it's meant to be the sort of thing where you can just kind of scroll
+[4646.12 - 4650.36]  through and get a visual sense of what you could do, and then figure out how you might
+[4650.36 - 4652.60]  assemble these puzzle pieces together.
+[4652.60 - 4657.44]  So, I'm going to go under this yellow or orange-ish category here to begin with.
+[4657.44 - 4662.32]  So, there exists in the world of scratch, not quite the same jargon that I'm using now,
+[4662.32 - 4666.24]  functions, and conditionals and loops that's more of the programmers way.
+[4666.24 - 4669.36]  This is more of the child-friendly way, but it's really the same idea.
+[4669.36 - 4674.92]  Under events, you have puzzle pieces that represent things that can happen while the world
+[4674.92 - 4675.92]  is running.
+[4675.92 - 4680.16]  So for instance, the first one here is sort of the canonical when the green flag is clicked.
+[4680.16 - 4681.16]  Why is that relevant?
+[4681.16 - 4685.56]  Well, in the two-dimensional world that scratch lives in, there's a stop sign which means stop,
+[4685.56 - 4687.28]  and there's a green flag which means go.
+[4687.28 - 4691.92]  So I can therefore drag one of these puzzle pieces over here so that when I click that green
+[4691.92 - 4695.28]  flag, the cat will in fact do something for me.
+[4695.28 - 4698.60]  It doesn't really matter where I drop it, so long as it's somewhere in the middle here,
+[4698.60 - 4700.24]  I'm going to go ahead and let go.
+[4700.24 - 4702.48]  Now, I want the look of the cat to change.
+[4702.48 - 4705.68]  I want to see like a cartoon speech bubble come out for now.
+[4705.68 - 4707.72]  So I'm going to go under looks here.
+[4707.72 - 4710.60]  And there's a bunch of different ways to say things and think things.
+[4710.60 - 4713.16]  I'm going to keep it simple and just drag this one here.
+[4713.16 - 4717.92]  And now notice when I get close enough to that first puzzle piece, they're sort of magnetic,
+[4717.92 - 4721.60]  and they want to snap together so I can just let go and boom, because they're a similar
+[4721.60 - 4724.52]  shape, they will lock together automatically.
+[4724.52 - 4730.16]  And notice too, if I zoom in here, the white oval, which by default says hello, is actually
+[4730.16 - 4731.56]  editable by me.
+[4731.56 - 4737.08]  Because it turns out that some functions can take arguments or more generally inputs that
+[4737.08 - 4738.60]  influence their behavior.
+[4738.60 - 4742.32]  So if I kind of click or double click on this, I can change it to the more canonical hello
+[4742.32 - 4746.48]  world or hello David or hello, whatever I want the message to be.
+[4746.48 - 4747.92]  I'm going to go ahead and zoom out.
+[4747.92 - 4752.16]  And now over here at top right, notice that I can very simply click the green flag.
+[4752.16 - 4755.76]  And I'll have written my first program in scratch.
+[4755.76 - 4758.52]  I clicked the green flag, it said go.
+[4758.52 - 4762.84]  And now notice it's sore stuck on that, because I never said stop saying go, but that's where
+[4762.84 - 4767.08]  I can click the red stop sign and sort of get the cat back to where I want it.
+[4767.08 - 4770.32]  So think about for just a moment, what it is we just did.
+[4770.32 - 4775.28]  So at the one hand, we have a very obvious puzzle piece that says say and it said something,
+[4775.28 - 4776.68]  but it really is a function.
+[4776.68 - 4781.48]  And that function does take an input represented by the white oval here, otherwise known as
+[4781.48 - 4783.68]  an argument or a parameter.
+[4783.68 - 4786.76]  But what this really is is just an input to the function.
+[4786.76 - 4793.28]  So we can map even this simple, simple scratch program onto our model of problem solving before,
+[4793.28 - 4796.44]  with an addition of what we'll call moving forward a side effect.
+[4796.44 - 4802.12]  A side effect in a computer program is often something that happens visually on the screen,
+[4802.12 - 4804.08]  or maybe audibly out of a speaker.
+[4804.08 - 4808.00]  It's something that just kind of happens as a result of you using a function, like a speech
+[4808.00 - 4809.76]  bubble appearing on the screen.
+[4809.76 - 4814.56]  So here, more generally, it's what we claimed represents the solving of a problem.
+[4814.56 - 4816.40]  And let's just consider what the input is.
+[4816.40 - 4821.12]  The input to this problem, say something on the screen, is this white oval here that
+[4821.12 - 4822.88]  I typed in, hello world.
+[4822.88 - 4827.32]  The algorithm, the step-by-step instructions, are not something really I wrote, like our
+[4827.32 - 4831.00]  friends at MIT implemented that purple say block.
+[4831.00 - 4836.56]  So someone there knows how to get the cat to say something out of its comical mouth.
+[4836.56 - 4841.04]  So the algorithm implemented in code is really equivalent to the say function.
+[4841.04 - 4847.00]  So a function is just a piece of functionality implemented in code, which in turn implements
+[4847.00 - 4848.00]  an algorithm.
+[4848.00 - 4852.12]  So algorithm is sort of the concept, and the function is actually the incarnation of it
+[4852.12 - 4853.12]  in code.
+[4853.12 - 4854.12]  What's the output?
+[4854.12 - 4858.38]  Well, hopefully, it's this side effect, seeing the speech bubble, come out of the cat's
+[4858.38 - 4859.68]  mouth like this.
+[4859.68 - 4865.32]  All right, so that's one such program, but it's always going to play and look the same.
+[4865.32 - 4869.20]  What if I actually want to prompt the human for their actual name?
+[4869.20 - 4872.12]  Well, let me go back to the puzzle pieces here.
+[4872.12 - 4875.24]  Let me go ahead and throw this whole thing away, and if you want to delete blocks, you
+[4875.24 - 4878.72]  can either right click or control click and choose from a menu, or you can just drag them
+[4878.72 - 4880.84]  there and sort of let go, and they'll disappear.
+[4880.84 - 4885.80]  I'm going to go back in and get another, another event block, even though I could have reused
+[4885.80 - 4886.80]  that same one.
+[4886.80 - 4891.20]  I'm going to go ahead and go under sensing now, and if I zoom in over here, you'll see
+[4891.20 - 4895.76]  a whole bunch of things, like I can sense distance and colors, but more pragmatically,
+[4895.76 - 4901.68]  I can use this function in blue, ask something, and then wait for the answer.
+[4901.68 - 4905.50]  And what's different about this puzzle piece is that it's always yes a function, it
+[4905.50 - 4910.04]  two takes an argument, but instead of having an immediate side effect like displaying something
+[4910.04 - 4916.80]  on the screen, it's essentially inside of the computer going to hand me back the response.
+[4916.80 - 4919.76]  It's going to return a value, so to speak.
+[4919.76 - 4923.72]  And a return value is something that the code can see, but the human can't.
+[4923.72 - 4927.40]  A side effect is something the human sees, but a return value is something only the computer
+[4927.40 - 4928.40]  sees.
+[4928.40 - 4931.28]  It's like the computer is handing me back the user's input.
+[4931.28 - 4932.28]  So how does this work?
+[4932.28 - 4933.92]  We'll notice, and this is a bit strange.
+[4933.92 - 4938.12]  This isn't usually how variables work, but scratch two supports variables, and that was
+[4938.12 - 4942.52]  a word I used quickly at the very start when we were making the chatbot, a variable like
+[4942.52 - 4945.36]  in math, x, y, or z, just store some value.
+[4945.36 - 4949.36]  But it doesn't have to store a number in code, it can store like a human name.
+[4949.36 - 4952.84]  So what's going to happen when I use this puzzle piece is that once the human types in
+[4952.84 - 4958.40]  their name and hit center, MIT, or really scratch, is going to store the answer, the so-called
+[4958.40 - 4962.60]  return value, in a variable that's designed to be called answer.
+[4962.60 - 4967.64]  But as we'll see, you can make your own variables down the line if you want, and call them anything
+[4967.64 - 4968.64]  you want.
+[4968.64 - 4970.08]  But let me go ahead and zoom out.
+[4970.08 - 4971.60]  Let me drag this over here.
+[4971.60 - 4975.16]  I'm going to use the default question, what's your name, but I could certainly change the
+[4975.16 - 4976.32]  text there.
+[4976.32 - 4978.96]  And let me go under looks again.
+[4978.96 - 4984.12]  Let me go ahead and grab the say block, and let me go ahead and say just for consistency,
+[4984.12 - 4989.20]  like hello, comma, okay, and now let me go under maybe sensing.
+[4989.20 - 4991.84]  I want to say, I want to say this answer.
+[4991.84 - 4994.16]  Well notice this, the shapes are important.
+[4994.16 - 4997.56]  This too is an oval, even though it's not white, but that's just because it's not editable.
+[4997.56 - 5000.92]  It's going to be handed to me by the ask function.
+[5000.92 - 5007.16]  Let me zoom out and grab a second say block like this, and notice it will magnetically clip
+[5007.16 - 5008.16]  together.
+[5008.16 - 5010.68]  Okay, hello again, so I can delete that.
+[5010.68 - 5013.44]  But now it's still the same shape even though it's a little smaller.
+[5013.44 - 5016.32]  Let me go back to sensing and notice what can happen here.
+[5016.32 - 5021.84]  When you have values, like words inside of a so-called variable, you can use those instead
+[5021.84 - 5023.60]  of manual input at your keyboard.
+[5023.60 - 5026.32]  And notice it, she wants to magnetics a slap into place.
+[5026.32 - 5029.64]  It'll grow to fit that variable because the shape is the same.
+[5029.64 - 5030.80]  And now let's do this.
+[5030.80 - 5032.88]  Let me click the green flag at right.
+[5032.88 - 5034.84]  I'm seeing quote unquote, what's your name?
+[5034.84 - 5038.56]  I'm getting a text box this time, like on a web page, for instance.
+[5038.56 - 5042.04]  Let me type in my name and watch closely what comes out of the cat's mouth as soon as I
+[5042.04 - 5044.64]  click the check mark or hit enter.
+[5044.64 - 5045.64]  Huh?
+[5045.64 - 5048.68]  Okay, I got my name right, but let me do it once more.
+[5048.68 - 5051.72]  Let me stop and start DAVID.
+[5051.72 - 5052.72]  Enter.
+[5052.72 - 5053.72]  It didn't work.
+[5053.72 - 5055.80]  Let me try one other.
+[5055.80 - 5056.80]  Maybe it's my name.
+[5056.80 - 5058.60]  Let's try Kelly.
+[5058.60 - 5059.60]  Enter.
+[5059.60 - 5063.40]  What's missing, obviously?
+[5063.40 - 5064.76]  Hello, there's a bug.
+[5064.76 - 5065.84]  A mistake in this program.
+[5065.84 - 5066.84]  But is there?
+[5066.84 - 5067.84]  What explains this?
+[5067.84 - 5072.00]  Even if you've never programmed before, intuitively, what could explain why I'm not seeing
+[5072.00 - 5073.00]  hello?
+[5073.00 - 5074.00]  Exactly.
+[5074.00 - 5075.00]  It's on two different lines.
+[5075.00 - 5079.08]  So it's doing one after the other.
+[5079.08 - 5080.08]  So it is happening.
+[5080.08 - 5085.12]  It's just you and I as the slowest things in the room are just not seeing it in time because
+[5085.12 - 5089.56]  it's happening so darn fast because my computer is so new and so fast.
+[5089.56 - 5090.96]  It's happening but way too quickly.
+[5090.96 - 5092.32]  So how can we solve this?
+[5092.32 - 5096.20]  We'll solve this in a few different ways and this is where in scratch, at least for problems
+[5096.20 - 5100.52]  at zero, wherein you'll have an opportunity to play around with this, I can scroll around
+[5100.52 - 5105.80]  here and okay, under control, I see something like wait, so I can just kind of slow things
+[5105.80 - 5109.88]  down and now notice too, if you hover over the middle of two blocks, if it's the right
+[5109.88 - 5114.64]  shape, it'll just snap into the middle two or you can just so you know, kind of drag
+[5114.64 - 5117.16]  things away to magnetically separate them.
+[5117.16 - 5118.16]  But this might solve this.
+[5118.16 - 5120.08]  Let me hit stop and then start.
+[5120.08 - 5122.88]  DAVID enter.
+[5122.88 - 5123.88]  Hello David.
+[5123.88 - 5128.36]  All right, that was a little, let's do like maybe two seconds to see it again.
+[5128.36 - 5129.36]  Green flag.
+[5129.36 - 5130.36]  DAVID enter.
+[5130.36 - 5131.36]  Hello.
+[5131.36 - 5132.36]  David.
+[5132.36 - 5134.80]  All right, it's working better.
+[5134.80 - 5139.56]  It's sort of more correct because I'm seeing the hello and the David but kind of stupid,
+[5139.56 - 5143.36]  right to see one and then the other wouldn't it be nice to say it all in one breath, so to
+[5143.36 - 5144.36]  speak.
+[5144.36 - 5146.32]  Well here's where we can maybe compose some ideas.
+[5146.32 - 5149.00]  So let me get rid of this weight and the additional block.
+[5149.00 - 5151.96]  Let's confine ourselves to just one say block.
+[5151.96 - 5157.00]  But let me go down to operations where we haven't been before and this is interesting.
+[5157.00 - 5161.40]  There's this bigger oval here that says join two things like apple and banana and those
+[5161.40 - 5165.12]  are just random placeholder words that you can override with anything you want but they're
+[5165.12 - 5167.84]  both ovals and white which means I can edit them.
+[5167.84 - 5169.08]  So let me go ahead and do this.
+[5169.08 - 5174.88]  Let me drag this on top of the say block and this is just going to therefore override the
+[5174.88 - 5176.16]  hello I put there.
+[5176.16 - 5181.40]  Now I don't want to say apple or banana but I do want to say hello comma and I then want
+[5181.40 - 5182.40]  to say my name.
+[5182.40 - 5188.52]  Okay, so now I can go back to sensing, go back to answer, drag and drop this here.
+[5188.52 - 5190.72]  That'll snap into place and let me zoom in.
+[5190.72 - 5195.08]  Now what I've done is take a function and on top of it I nested another function, the
+[5195.08 - 5200.76]  join function that takes two arguments or inputs and presumably joins them together as
+[5200.76 - 5201.96]  per its name.
+[5201.96 - 5203.64]  So let's see what this does for us.
+[5203.64 - 5205.48]  Let me click stop and start.
+[5205.48 - 5209.56]  I'll type in David, enter and it's so close.
+[5209.56 - 5211.32]  Now this is just kind of an aesthetic bug.
+[5211.32 - 5214.04]  What have I done wrong here?
+[5214.04 - 5216.96]  There's no space so it looks a little wrong but that's an easy fix.
+[5216.96 - 5221.64]  I just need to literally go into the hello block after the comma, hit the space bar so
+[5221.64 - 5226.00]  that now when I stop and start again and type in David, now I see something that's closer
+[5226.00 - 5229.92]  to the grammar we might typically expect syntactically here.
+[5229.92 - 5230.92]  All right.
+[5230.92 - 5233.88]  So let's model this after what we just saw earlier.
+[5233.88 - 5238.72]  We've now introduced a so-called return value and this return value is something we can
+[5238.72 - 5240.72]  then use in the way we want.
+[5240.72 - 5243.08]  It's not happening immediately like the speech bubble.
+[5243.08 - 5247.48]  It's clearly being passed to me in some way that I can use to plug in somewhere else
+[5247.48 - 5248.92]  like into that join block.
+[5248.92 - 5253.24]  So if we consider the role of these variables playing, let's consider the picture now as
+[5253.24 - 5254.24]  follows.
+[5254.24 - 5259.28]  If the input now to the first function, the ask block is what's your name, quote unquote,
+[5259.28 - 5263.48]  that's indeed being fed into the ask block and the result this time is not a speech bubble.
+[5263.48 - 5265.72]  It's not some immediate visual side effect.
+[5265.72 - 5272.96]  It is the answer itself stored in a so-called variable as represented by this blue oval.
+[5272.96 - 5279.08]  Meanwhile, what I want to do is combine that answer with some text I came up with in advance
+[5279.08 - 5281.08]  by kind of stacking these things together.
+[5281.08 - 5284.92]  Now visually in scratch, you're stacking them on top but it's really that you're passing
+[5284.92 - 5287.60]  one into the other into the other.
+[5287.60 - 5290.66]  As much like math when you have the parentheses and you're supposed to do what's inside the
+[5290.66 - 5293.72]  parentheses and then work your way out, same idea here.
+[5293.72 - 5298.68]  You want to join hello and answer together and whatever that output is, that then becomes
+[5298.68 - 5304.00]  the input to the say block which like in math is outside of the join block itself.
+[5304.00 - 5306.20]  So pictorially it might now look like this.
+[5306.20 - 5308.68]  There's two inputs to this story.
+[5308.68 - 5311.60]  Hello comma space and the answer variable.
+[5311.60 - 5313.60]  The puzzle piece in question is join.
+[5313.60 - 5318.24]  Which goal in life had better be to give me the full phrase that I want, hello comma
+[5318.24 - 5323.00]  David, let's shift everything over now because that output is about to become the input to
+[5323.00 - 5328.40]  the say block which itself will now have the so-called side effect.
+[5328.40 - 5333.92]  And so this too is what programming and in turn what computer science is about is composing
+[5333.92 - 5339.88]  with the solutions to smaller problems, solutions to bigger problems using those component pieces.
+[5339.88 - 5343.96]  And that's what each of these puzzle pieces represents is a smaller problem that someone
+[5343.96 - 5347.08]  else or maybe even you has already solved.
+[5347.08 - 5351.00]  Now we can kind of spice things up here if I go back to scratch's interface.
+[5351.00 - 5352.52]  We don't have to use just the puzzle piece here.
+[5352.52 - 5354.04]  I can do something like this.
+[5354.04 - 5357.04]  Let me go ahead and drag these apart and get rid of the say block.
+[5357.04 - 5360.98]  Down here just for fun there's all these extensions that you can add over the internet to your
+[5360.98 - 5362.28]  own scratch environment.
+[5362.28 - 5368.12]  And if I go to like text to speech down here, I can for instance do a speak block instead
+[5368.12 - 5370.68]  of a say block, colored here in green.
+[5370.68 - 5373.36]  I can now reconnect the join block in here.
+[5373.36 - 5377.48]  And if we could raise the volume just a little bit, let me stop the old version, start the
+[5377.48 - 5381.88]  new version, type in my name and hear what scratch actually sounds like.
+[5381.88 - 5383.92]  Hello David.
+[5383.92 - 5388.24]  Okay, not very cat like but we can kind of waste some time on this by like dragging these
+[5388.24 - 5390.12]  set voice to box.
+[5390.12 - 5394.24]  And I can put this anywhere I want, but above the speak block.
+[5394.24 - 5397.04]  So I'm just going to put it here even though I've already asked a question.
+[5397.04 - 5398.72]  The kitten sounds appropriate.
+[5398.72 - 5399.96]  Let's try again.
+[5399.96 - 5400.96]  DAVID.
+[5400.96 - 5402.48]  Meow meow.
+[5402.48 - 5404.32]  Okay.
+[5404.32 - 5408.16]  And then let's say giant little creepier.
+[5408.16 - 5409.16]  Here we go.
+[5409.16 - 5410.16]  DAVID.
+[5410.16 - 5411.16]  And lastly.
+[5411.16 - 5412.16]  Hello David.
+[5412.16 - 5413.16]  Alright.
+[5413.16 - 5414.68]  Little ransom like instead.
+[5414.68 - 5418.40]  Alright, so that's just some additional puzzle pieces but really just the same idea.
+[5418.40 - 5419.96]  But I like that we've introduced some sound.
+[5419.96 - 5420.96]  So let's do this.
+[5420.96 - 5423.24]  Let me go ahead and throw away a lot of those puzzle pieces.
+[5423.24 - 5427.84]  Give ourselves with just the when green flag clicked and play around with some other building
+[5427.84 - 5430.00]  blocks that we've seen already thus far.
+[5430.00 - 5433.84]  Let me go ahead for instance, under sound and let's make the cow actually meow.
+[5433.84 - 5439.00]  So it turns out scratch being a cat by default comes with some sounds by default like meowing.
+[5439.00 - 5443.88]  So if we go ahead and click the green flag after programming this program, let's hear what
+[5443.88 - 5445.56]  he sounds like now.
+[5445.56 - 5447.88]  Okay, kind of cute.
+[5447.88 - 5452.80]  And if you want to scratch to meow twice, you can just play the game again.
+[5452.80 - 5453.80]  And the third time.
+[5453.80 - 5457.16]  Alright, but it's going to get a little tedious as cute as it is.
+[5457.16 - 5458.32]  So I can solve that.
+[5458.32 - 5462.32]  Let's just grab three of the puzzle pieces and just drag them together and let them connect.
+[5462.32 - 5464.00]  And now click the green flag.
+[5464.00 - 5470.60]  Alright, it gets less cute quickly but maybe we can slow it down so that the cat doesn't
+[5470.60 - 5472.44]  sound so hungry maybe.
+[5472.44 - 5476.04]  Let me go under, let's see under control.
+[5476.04 - 5479.60]  Let's grab one of those wait one second and maybe plop a couple of these in the middle
+[5479.60 - 5480.60]  here.
+[5480.60 - 5483.60]  Let's just grab things and now click the green flag.
+[5483.60 - 5489.36]  Okay, still a little hungry but let's see if we change it to two and then I change it
+[5489.36 - 5491.44]  to two down here in both places.
+[5491.44 - 5493.44]  Let's play it again.
+[5493.44 - 5498.28]  Okay, cuter maybe.
+[5498.28 - 5501.60]  But now I'm venturing into badly program territory.
+[5501.60 - 5502.60]  This is correct.
+[5502.60 - 5507.44]  If my goal is to get the cat to meow three times pausing in between, sorry, three times pausing
+[5507.44 - 5514.08]  in between, what is bad about this code even if you've never programmed before though?
+[5514.08 - 5515.76]  Yeah in the middle?
+[5515.76 - 5520.68]  Yeah, I literally had to repeat myself three times essentially copy pasting and frankly
+[5520.68 - 5524.24]  I could have been really lazy and I could right click or control click and I could have chosen
+[5524.24 - 5530.76]  duplicate but generally when you copy paste code or when you duplicate puzzle pieces, probably
+[5530.76 - 5532.28]  doing something wrong.
+[5532.28 - 5533.28]  Why?
+[5533.28 - 5537.88]  Solving the problem correctly but it's not well designed but even if for only because when
+[5537.88 - 5540.76]  I changed the number of seconds now I had to change it in two places.
+[5540.76 - 5545.48]  So I had one initially then I had to change it to two and if you just imagine in your
+[5545.48 - 5551.64]  mind's eye having not like six puzzle pieces but 60 or 600 or 6000 you're going to screw
+[5551.64 - 5552.64]  up eventually.
+[5552.64 - 5555.72]  If it's on you to remember to change something here and here and here and here like you're
+[5555.72 - 5557.12]  going to mess up.
+[5557.12 - 5563.04]  It's better to keep things simple and ideally centralized by factoring outcome and functionality.
+[5563.04 - 5567.66]  And clearly playing sound and waiting is something I'm doing at least twice if not a third
+[5567.66 - 5569.24]  time here as well.
+[5569.24 - 5570.52]  So how can we do this better?
+[5570.52 - 5573.08]  Well remember this thing loops.
+[5573.08 - 5576.72]  Maybe we can just do something a little more cyclically so I tell the computer do something
+[5576.72 - 5580.12]  once but I tell it how many times to do that all together.
+[5580.12 - 5584.84]  So notice here by coincidence under control I have a repeat block which doesn't say loop
+[5584.84 - 5586.88]  but that's certainly the right semantics.
+[5586.88 - 5591.16]  Let me go ahead and drag the repeat block in and I'll change the 10 to 3 just for consistency
+[5591.16 - 5592.16]  here.
+[5592.16 - 5597.36]  Back to sound I'm going to go ahead and play sound meow until done just as before and
+[5597.36 - 5602.20]  just so it's not meowing too fast under control I'm going to grab a weight one second and
+[5602.20 - 5603.48]  keep it inside the loop.
+[5603.48 - 5609.32]  And notice that the loop here is sort of hugging these puzzle pieces by growing to fill however
+[5609.32 - 5611.92]  many pieces I actually cram in there.
+[5611.92 - 5615.84]  So now if I click play the effect is going to be the same but it's arguably not only correct
+[5615.84 - 5623.64]  but also well designed because now if I want to change the weight change it in one place
+[5623.64 - 5628.20]  if I want to change the total number of times change it in one place so I've modularized
+[5628.20 - 5631.84]  the code and made it better designed in this case.
+[5631.84 - 5637.84]  But now this is silly because even though I want the cat to meow it feels like any program
+[5637.84 - 5641.64]  in which I want this cat to meow I have to make these same puzzle pieces and connect them
+[5641.64 - 5646.36]  together wouldn't it be nice to invent the notion of meowing once and then actually have
+[5646.36 - 5650.88]  a puzzle piece called meow so when I want the cat to meow it will just meow.
+[5650.88 - 5655.92]  Well I can do that too let me scroll down to my blocks here in pink I'm going to click
+[5655.92 - 5659.68]  make a block and I'm going to literally make a new puzzle piece that MIT didn't think
+[5659.68 - 5663.96]  of called meow and I'm going to go ahead and click OK.
+[5663.96 - 5671.36]  Now I have in my code area here a define block which literally means define meow as follows
+[5671.76 - 5676.60]  so how am I going to do this well I'm going to propose that meowing just means to play
+[5676.60 - 5682.00]  the sound meow until done and then wait one second and notice now I have nothing inside
+[5682.00 - 5688.04]  my actual program which begins when I click the green flag but notice at top left because
+[5688.04 - 5693.64]  I made a block called meow I now have access to one that I can drag and drop so now I can
+[5693.64 - 5701.32]  drag meow into this loop and perm I comment about abstracting the lower level implementations
+[5701.32 - 5706.08]  details away I'm going to sort of unnecessarily dramatically just move that out of the way
+[5706.08 - 5711.16]  it still exists I didn't delete it but now out of sight out of mind now if you agree with
+[5711.16 - 5716.12]  me that meow means for the cat to make a sound we've abstracted away what it means mechanically
+[5716.12 - 5721.28]  for the cats to say that sound and so we now have our own puzzle piece that I can just
+[5721.28 - 5724.60]  now use forever because I invented the meow block already.
+[5724.60 - 5727.88]  Now I can do one better than this it would be nice if I could just tell the meow block
+[5727.88 - 5732.44]  how many times I want it to meow because then I don't need to waste time using loops either
+[5732.44 - 5739.04]  myself so let me do this let me zoom out and let me go back to my defined block let me right
+[5739.04 - 5742.72]  click or control click and just edit it or I could delete it and start over but I'll just
+[5742.72 - 5747.32]  edit it and specifically let me say you know what let's add an input otherwise known as
+[5747.32 - 5752.20]  an argument to this meow block and we'll call it maybe n from the number of times I want
+[5752.20 - 5756.72]  it to meow and just to be super clear I'm going to add a label which has no functional impact
+[5756.72 - 5760.88]  but it just helps me remember what this does so I'm going to say meow and time so that when
+[5760.88 - 5766.44]  I see the puzzle piece I know what the n actually represents if I now click okay my puzzle
+[5766.44 - 5770.68]  piece looks a little different at top left now it has the white oval into which I can type
+[5770.68 - 5777.64]  or drag input notice down here in the defined block I now see that same input called n so
+[5777.64 - 5783.68]  what I can do now is this let me go under control drag the repeat block here and I have to
+[5783.68 - 5789.52]  do a little switcheroo let me disconnect this plug it inside of the repeat block reconnect
+[5789.52 - 5794.12]  all of this and I don't want 10 and heck I don't even want three down here anymore I can
+[5794.12 - 5800.52]  drag this input because it's the right shape and now declare that meowing n times means
+[5800.52 - 5806.08]  to repeat the following n times play sound meow until done wait one second and keep doing
+[5806.08 - 5813.12]  that n total times if I now zoom out and scroll up notice that my usage of this puzzle
+[5813.12 - 5817.88]  piece has changed such that I don't actually need the repeat block anymore I can disconnect
+[5817.88 - 5823.92]  this and heck I can actually right click and control click and delete it just use this under
+[5823.92 - 5830.40]  the green flag change this to a three and now I have the essence of this meowing program
+[5830.40 - 5834.12]  the implementation details are out of sight out of mind once they're correct I don't need
+[5834.12 - 5839.16]  to worry about them again and this is exactly how scratch itself works I have no idea how
+[5839.16 - 5844.00]  MIT implemented the weight block or the repeat block heck there's a forever block and there's
+[5844.00 - 5849.24]  a few others but I don't need to know or care because they've implemented those building blocks
+[5849.24 - 5853.80]  that I can then implement myself I don't necessarily know how to build a whole chatbot but on
+[5853.80 - 5860.44]  top of open a eyes API this web based service I can implement on chatbot because they've done
+[5860.44 - 5865.48]  the heavy lift of actually implementing that for me well let's do just a few more examples here
+[5865.48 - 5869.72]  let's bring the cat all the more to life let me throw away the meowing let me open up under when
+[5869.72 - 5875.08]  green flag clicked how about that forever block that we just glimpsed let me go ahead and now add
+[5875.08 - 5881.08]  to the mix what we called earlier conditionals which allow us to ask questions and decide whether or
+[5881.08 - 5888.44]  not we should do something so under this let me go ahead and under forever say if the following is
+[5888.44 - 5894.52]  true well what Boolean expression do I want to ask well let's implement how about this program and
+[5894.52 - 5900.84]  we'll figure out if it works under sensing I'm going to grab this a very angled puzzle piece called
+[5900.84 - 5908.04]  touching mouse pointer that is the cursor and only if that question has a yes answer do I want to
+[5908.04 - 5915.72]  play the sound meow until done so let me zoom in here and in English what is this going to implement
+[5915.72 - 5921.88]  really just describe what this program does less arcanely as the code itself yeah
+[5927.08 - 5931.16]  yeah if you move the mouse over the cat it will make noise so it's kind of like
+[5931.16 - 5936.68]  implementing petting a cat if you will so let me zoom out click the green flag and notice nothing's
+[5936.68 - 5941.88]  happening yet but notice my puzzle pieces are highlighted in yellow because it is in fact still
+[5941.88 - 5946.84]  running because it's doing something forever and it's constantly checking if I'm touching the mouse
+[5946.84 - 5954.60]  pointer and if so it's like I just put the cat now it stopped until I move the cursor again now it's
+[5954.60 - 5959.72]  stopped if I leave it there it's going to keep me out because it's going to be stuck in this loop forever
+[5960.44 - 5966.44]  but it's correct insofar as I'm petting the cat let me do this though let me make a mistake this time
+[5966.44 - 5971.00]  let me forget about the forever and just do this and you might think this is correct let me click
+[5971.00 - 5977.88]  the green flag now let me pet the cat and like nothing's actually working here why though logically
+[5979.00 - 5985.00]  yeah yeah the program so darn fast it already ran through the sequence and at the moment in time
+[5985.00 - 5990.52]  when I click the green flag no I was not touching the mouse pointer and so it was too late by the time
+[5990.52 - 5995.56]  I actually moved the cursor there but by using the forever block which I did correctly the first time
+[5995.56 - 6001.56]  this ensures that scratch is constantly checking the answer to that question so if and when I do pet the
+[6001.56 - 6009.64]  cat it will actually detect as much all right up out a few final examples before you're on your way
+[6009.64 - 6013.56]  building some of your own first programs with these building blocks let me go ahead and open up a
+[6013.56 - 6021.40]  program that I wrote in advance in fact about 20 years ago whereby let me pull this up whereby we
+[6021.40 - 6026.76]  have in this example a program I wrote called Oscar time and this was the result of our first
+[6026.76 - 6032.36]  assignment in this class whereby when MIT was implementing scratch for the very first time we
+[6032.36 - 6037.00]  needed to implement our very own scratch program as well I'm going to go ahead and full screen it here
+[6037.00 - 6042.92]  the goal is to drag as much falling trash as you can to Oscars trash can before his song ends for which
+[6042.92 - 6049.00]  one volunteer would be handy here okay so your hand go up quickly and blue yeah come on up all right
+[6049.00 - 6053.64]  so you're playing for a stress ball here if we will at one at some point I'm going to talk over
+[6053.64 - 6057.88]  what you're actually playing just so that we can point out what it is we're trying to glean from
+[6057.88 - 6062.28]  this program and I'll stipulate this probably took me like eight 12 hours and as you'll soon see the
+[6062.28 - 6066.20]  song starts to drive you nuts after a while because I was trying to synchronize everything in the
+[6066.20 - 6070.36]  game to a childhood song with which you might be familiar let me go ahead and say hello if you'd
+[6070.36 - 6077.80]  like to introduce yourself oh hello so I'm Han and I'm a first year student I'm pretty excited for
+[6077.80 - 6082.76]  this class welcome well here is Oscar time if you want to go ahead and take control of the keyboard
+[6082.76 - 6087.88]  all you'll need to do is drag and drop trash that falls from the sky into the trash can
+[6091.88 - 6099.32]  oh I love trash anything 30 or 10 very nice the score is one
+[6099.96 - 6110.84]  anything rack it a rock or a nice score is two all right good three and let's see what happens
+[6112.76 - 6116.44]  you'll see a sneaker was perfectly timed thank you very much with the song after figuring out
+[6116.44 - 6121.56]  exactly how many seconds it had to wait now Han can be dragged not only the piece of trash but the
+[6121.56 - 6128.92]  shoe as well and it's around this point in the game where the novelty starts to wear off because
+[6128.92 - 6132.20]  there's like three more minutes of this game where more and more stuff starts to fall from the
+[6132.20 - 6136.76]  sky so as Han is you continue to play I'm gonna cut over here you keep playing let's consider
+[6136.76 - 6142.36]  how I implemented this whereby we'll start at the beginning the very first thing I did when
+[6142.36 - 6146.68]  implementing Oscar time honestly was the easy part like I found a lamp post that looked a little
+[6146.68 - 6151.80]  something like this and I made the so-called costume for the whole stage and that was it the game
+[6151.80 - 6156.20]  didn't do anything you can't play anything you can green flag nothing happened but then I figured
+[6156.52 - 6163.16]  how to turn the scratch cat otherwise known more generally as a sprite into a trash can instead
+[6163.16 - 6169.16]  and so the trash can meanwhile is clearly animated because I realized that oh I can give sprites
+[6169.16 - 6174.20]  like the cat different costume so I can make the cat not only look like a trash can but if I want
+[6174.20 - 6179.08]  it's lid to go up well that's just another costume and if I want to see Oscar popping out that's
+[6179.08 - 6185.16]  just a third costume and so I made my own simplistic animation and you can kind of see it it's very
+[6185.16 - 6190.44]  jittery step by step by step by creating the illusion of animation by really just having a few
+[6190.44 - 6195.48]  different images or costumes on Oscar I hope you appreciate how much effort went involved into timing
+[6195.48 - 6200.20]  each of these pieces of trash with the specific mention of that type of piece of trash in the music
+[6200.20 - 6205.56]  okay 20 years later still clinging so you're doing amazing by the way how do we get the trash to
+[6205.56 - 6209.16]  fall in the first place well at the very beginning of the game the trash just started falling from
+[6209.16 - 6215.24]  some random location what does it mean for trash to fall from the sky a big climax here
+[6217.88 - 6225.56]  there you go trash on the ground there we go and your final score is
+[6228.84 - 6238.52]  a big random applause if we could for hot thank you so just to be clear now let's decompose this
+[6238.52 - 6243.88]  fairly involved program that took me a lot of hours to make into its component part so this is
+[6243.88 - 6247.80]  just a sprite and I figured out eventually how to change its costume change its costume change its
+[6247.80 - 6252.28]  costume to simulate some kind of animation and I also realized that oh I don't need to just have
+[6252.28 - 6257.32]  one sprite or one cat or trash can you can create a second sprite a third sprite and many more so I
+[6257.32 - 6264.52]  just told the sprite to go to a random location at y equals 180 and x equals something I think I
+[6264.52 - 6268.60]  restricted x to be in this region which is why the trash never falls from over here just a little
+[6268.60 - 6273.48]  bit of math based on that Cartesian plane that we saw a slide of earlier and then I probably had a
+[6273.48 - 6279.48]  loop that told the trash to move a pixel move a pixel down down down down until it eventually hits
+[6279.48 - 6283.72]  the bottom and therefore just stops so we can actually see this step by step and this is
+[6283.72 - 6288.76]  representative of how even for something like your first problem said in CS50 and would scratch
+[6288.76 - 6295.40]  specifically you might build some of the same so I'm going to go back into CS50 studio for today
+[6295.40 - 6299.72]  which is linked on the courses website which has a few different versions of this and other
+[6299.72 - 6306.04]  programs called Oscar 0 through Oscar 4 where 0 is the simplest and truly I meant it when I
+[6306.04 - 6311.48]  look inside this program to see my code like this was it there was no code because all I did was
+[6311.48 - 6317.08]  put the sprite on the screen and change it from a cat to a trash can and I added a costume for
+[6317.08 - 6322.28]  the stage so to speak so that the lamp post would be fixated there if I then go to the next
+[6322.28 - 6327.80]  version of code version 1 so to speak then I had code that did this now notice there's a few
+[6327.80 - 6333.56]  things going on here at bottom left you'll see of course the trash can and then at top right the trash
+[6333.56 - 6339.24]  here are the corresponding sprites down here so when Oscar is clicked on here the trash can you see the
+[6339.24 - 6344.76]  code I wrote the puzzle pieces I dragged for Oscar and in a moment when we click on trash you'll see
+[6344.76 - 6350.12]  the code I wrote or the puzzle pieces I wrote a dragged and dropped for the trash piece specifically
+[6350.12 - 6356.84]  so what does Oscar do well I first switch his costume to Oscar 1 which I assume is this the closed
+[6356.84 - 6363.72]  trash can then forever Oscar does the following if Oscars touching the mouse pointer then change
+[6363.72 - 6369.80]  the costume to Oscar 2 otherwise that is if not touching the mouse pointer change the costume to
+[6369.80 - 6375.32]  Oscar 1 well what's the implication any time I move the cursor over the trash can the lid just pops
+[6375.32 - 6381.48]  up which was exactly the animation I wanted to achieve meanwhile if we do this and click the green
+[6381.48 - 6387.72]  flag you can see that in action even for this simple version if I move the cursor over Oscar we have
+[6387.72 - 6391.80]  the beginnings of a game even though there's no score there's no music or anything else but I've
+[6391.80 - 6397.96]  solved one of my problems meanwhile if I click on the trash piece here and then you'll see no code
+[6397.96 - 6403.72]  has been written for it yet so we move on to Oscar version 2 and see inside it and Oscar
+[6403.72 - 6409.24]  version 2 when I click on trash ah now there's some juicy stuff happening here and in fact this
+[6409.24 - 6415.08]  trash sprite has two programs or scripts associated with it and that's fine each of them starts with
+[6415.08 - 6420.84]  when green flag clicked which means the piece of trash will do two things at once essentially in parallel
+[6420.84 - 6424.44]  the first thing it will do is we'll set drag mode to dragable and that's just a scratch thing that
+[6424.44 - 6429.00]  lets you actually move the sprites by clicking on them making them dragable then it goes to a random
+[6429.00 - 6435.16]  x location between 0 and 240 so yeah that must be what I did from the middle all the way to the right
+[6435.16 - 6441.24]  and I set y always to 180 which is why the trash always comes from the sky from the very top then
+[6441.24 - 6447.24]  I said forever change your y by negative one and here's where it's useful to know what 180 is 240 is
+[6447.24 - 6452.68]  and so forth because if I want the trash to go down so to speak that's changing its y by a pixel by
+[6452.68 - 6458.84]  a pixel by a pixel and thankfully MIT implemented it such that if the trash tries to go off the screen
+[6458.84 - 6463.56]  it will just stop automatically even if it's inside of a forever block let's do lose control over
+[6463.56 - 6469.32]  the sprites altogether but in parallel what's happening is this also when the green flag is clicked
+[6469.32 - 6476.28]  the trash piece is doing this too forever if touching Oscar what's it doing in blue here
+[6476.44 - 6484.92]  sort of teleporting away now to your eye hopefully it looks like it's going into the trash can but what does
+[6484.92 - 6489.56]  that mean to go into the trash can well I just put it back into the sky as though a new piece of trash
+[6489.56 - 6496.04]  is falling so even though you saw one piece of trash 2 3 4 and so forth it's the same sprite just
+[6496.04 - 6502.36]  acting that out again and again so here if I click play on this program you'll see that it starts
+[6502.36 - 6509.08]  falling one pixel at a time because it's draggable I can sort of pull it away and move it over to the
+[6509.08 - 6514.60]  trash can like that and as soon as I do it seems to go in but really it just teleported to a different
+[6514.60 - 6519.96]  x location still at y equals 180 again it's not much of a game yet there's no score there's no music
+[6519.96 - 6527.00]  or anything but let's go to Oscar 3 now and in Oscar 3 if we scroll over to the trash even more
+[6527.00 - 6531.96]  is happening here and so far as I realized you know what there was kind of an inefficiency before
+[6532.60 - 6539.32]  previously I had these two programs or scripts synonym whereby they both went to the top by going to
+[6539.32 - 6546.92]  0 to 240 for x and then 180 for y and if you noticed I used that here and I used that down here in
+[6546.92 - 6550.92]  both programs now that's who's kind of stupid because I literally copied and pasted the same code so
+[6550.92 - 6555.08]  if I ever want to change that design I have to change it in two places and I already proposed that
+[6555.08 - 6559.96]  we frown upon that so what did I do in this version I just created my own block and I decided to
+[6559.96 - 6566.28]  call my own function go to top what does it mean to go to the top pick a random x between those values
+[6566.28 - 6573.48]  and fixate on y equals 180 initially now in both of those programs which are otherwise identical I just
+[6573.48 - 6578.28]  say what I mean go to top go to top and if I really wanted to I could drag this out of the way and never
+[6578.28 - 6584.76]  think about it again because now that functionality exists so correct but arguably better designed I've
+[6584.76 - 6592.04]  now factored out commonality so as to use and reuse my code as well so let's go up to Oscar version
+[6592.04 - 6599.72]  4 now and in Oscar time version 4 the trash can does a little something more whereby what have I
+[6599.72 - 6605.80]  added to this mix even though we haven't dragged this puzzle piece together before yeah what's new
+[6607.00 - 6612.28]  yeah so it turns out on the left here there's a variables category which is goes beyond the
+[6612.28 - 6617.56]  answer variable that we just automatically get from the ask block you can create your own variables
+[6617.56 - 6623.96]  xyz but in computer and programming it's best to name things not silly simple words like xyz but
+[6623.96 - 6629.64]  full fledged words that say what they are like score so I'm setting a score variable to zero and then
+[6629.64 - 6635.80]  anytime the trash is touching Oscar before it teleports away to the top I change the score by one
+[6635.80 - 6640.60]  that is increment the score by one and what scratch does automatically for me is it puts a little
+[6640.60 - 6648.04]  billboard up here showing me the current score so if I now play this game once more the score is
+[6648.04 - 6653.64]  going to start at zero but if I drag this trash over here and even let it fall in as soon as it touches
+[6653.64 - 6658.52]  the score goes to one and now if I click and drag again the score is going to as soon as it touches
+[6658.52 - 6663.72]  Oscar I'm going to go to two and so forth and you saw on the final floors with hunt playing that
+[6663.72 - 6668.68]  once you had the sound and other pieces of trash which are just really other sprites and I just had
+[6668.68 - 6673.72]  wait like a minute wait two minutes so that the trumpet would fall at the right time I've broken
+[6673.72 - 6679.56]  down a fairly involved program into these basic building blocks and when you to write your own program
+[6679.56 - 6683.96]  that's exactly how you should approach it even if you have these grand aspirations to do this or that
+[6684.52 - 6691.00]  start by the simple problems and figure out what bytes can I bite off in order to make progress baby
+[6691.00 - 6696.44]  steps if you will to the final solution well let's look at one other set of examples before we have
+[6696.44 - 6701.32]  one final volunteer to come up and as you'll soon see it's tradition and CS50 to end the first class
+[6701.32 - 6705.80]  with cake so in a moment cake will be served out on the transept and please feel free to come up and say
+[6705.80 - 6711.08]  hi and ask questions if you'd like to let me go ahead and open up though a series of building blocks
+[6711.08 - 6716.60]  here via which we can make so-called ivy's hardest game which is one implemented by one of your
+[6716.60 - 6722.28]  predecessors a former classmate from CS50 so here we have a whole bunch of puzzle pieces written by
+[6722.28 - 6727.08]  your classmates but let me go ahead and zoom in on this screen you'll see that this Harvard crest
+[6727.08 - 6732.28]  is my sprite so it's not a cat it's not a trash can it's a Harvard crest and it exists in a very simple
+[6732.28 - 6737.96]  two-dimensional world with two walls next to it if I click on the green flag notice that with my
+[6737.96 - 6744.12]  hands here I can go up I can go down I can go left and I can go right but if I try going too far
+[6744.12 - 6750.28]  right I get stuck on the wall if I go too far left I get stuck on the wall well it's the sort of
+[6750.28 - 6755.48]  the beginning of any animation or game but how do I do this well let me go up here and propose
+[6755.48 - 6760.76]  that the first thing the Harvard sprite is doing is it's going to the middle 0 comma 0 and it's
+[6760.76 - 6767.48]  then forever listening for the keyboard and feeling for walls now those are functions I implemented
+[6767.48 - 6772.68]  myself to kind of describe what I wanted the program to do and let's do the shorter one first
+[6772.68 - 6777.64]  what does it mean to feel for the walls just to ask the question if you're touching the left wall
+[6777.64 - 6783.32]  change your x by one if you're touching the right wall change your x by negative one
+[6784.68 - 6792.52]  why have I defined touching walls in this weirdly mathematical way yeah sure yeah
+[6799.16 - 6803.96]  exactly because if I've gone so far right that I'm touching the right wall while I'm already kind
+[6803.96 - 6808.92]  of on top of the wall a little bit so I effectively want the sprite to bounce off of it and the
+[6808.92 - 6813.00]  easiest way to do that is just to say back up one pixel as though you can't go any further and same
+[6813.00 - 6818.20]  for the left wall meanwhile let me scroll over to the second script or program that's running in
+[6818.20 - 6822.28]  parallel it's a little longer but it's not more complicated what does it mean to listen for
+[6822.28 - 6830.52]  keyboard well just check if the key up arrow is pressed change y by one air go go up else if the
+[6830.52 - 6835.64]  key down arrow is pressed then change y by negative one key right arrows press change x by one
+[6835.64 - 6839.24]  and so forth so again this is where the math and the numbers are useful because it gives you a
+[6839.24 - 6846.12]  world in which to live up down left right deconstructed into some simple arithmetic values all right so
+[6846.12 - 6851.72]  the net result is that we have a crest living in this world well let's add a bit of competition here
+[6851.72 - 6856.12]  and then the second version of this game let me go ahead and full screen it again click play and now
+[6856.12 - 6862.36]  we'll see sort of an enemy bouncing back and forth autonomously so there's no one playing except me
+[6862.36 - 6866.92]  I'm controlling Harvard Yale is bouncing on its own and nothing bad's going to happen if it hits me
+[6866.92 - 6872.20]  but it does seem to be autonomous so how is this working well if it's doing this forever there's
+[6872.20 - 6878.28]  probably a forever loop involved so let's see inside here let's click not on Harvard but on the Yale
+[6878.28 - 6883.48]  sprite and sure enough if we focus on this for a moment we'll see that the first thing Yale does is
+[6883.48 - 6887.72]  go to 0 comma 0 it points in direction 90 degrees which just gives you a sense of whether you're
+[6887.72 - 6892.52]  facing left or right or wherever and then it forever does the following if it's touching the left wall
+[6892.52 - 6898.28]  or touching the right wall I was a little clever this time if I may I just kind of turn around 180
+[6898.28 - 6903.88]  degrees which effectively bounces me back in the opposite direction otherwise I go ahead and no
+[6903.88 - 6908.36]  matter what just move one step and this is why Yale is always moving back and forth so a quick
+[6908.36 - 6913.16]  question if I wanted to speed up Yale and make this beginning of a game harder what would I do
+[6914.60 - 6921.08]  yeah yeah so let's have to move like 10 steps at a time right this looks like a much harder
+[6921.08 - 6925.88]  game if you will like level 10 now because it's just moving so much faster all right well let's try
+[6925.88 - 6930.92]  a third version of this that's another ingredient let me full screen this and click play and now you'll
+[6930.92 - 6938.92]  see the even smarter MIT homing in on me by following my actual movements so this is sort of like
+[6938.92 - 6944.92]  boss level material now and it's just going to follow me so how is this working well it's kind of a
+[6944.92 - 6949.96]  common game paradigm but what does this mean well let's see inside here let's click on MIT's
+[6949.96 - 6955.72]  sprite it's pretty darn easy go to some random position just to make it a little interesting
+[6955.72 - 6960.84]  less MIT always start in the center and then forever point towards the Harvard logo outline which is
+[6960.84 - 6965.08]  the name the former student gave to the costume that the sprite is wearing that looks like a
+[6965.08 - 6969.32]  Harvard crest and then move one step so a corollary of the previous question how do we make the game
+[6969.32 - 6975.80]  harder and MIT even faster well we can change this to be like 10 steps and now you'll see
+[6976.52 - 6981.96]  MIT is a little twitchy because this is kind of a visual bug let me make it full screen
+[6981.96 - 6990.84]  why is this visual glitch happening it's literally doing what I told it to do it just looks stupid yeah
+[6994.04 - 7001.24]  let's say again yeah it's moving so fast that it's sort of going 10 pixels this way but then I
+[7001.24 - 7005.00]  kind of it kind of overshot me so then it's doubling back to follow me again and it's doubling
+[7005.00 - 7009.40]  back this way and because these are such big footsteps if you will it just has this visual
+[7009.40 - 7013.40]  effect of twitching back and forth so we might have to throttle that back a bit and make it five or two
+[7013.40 - 7019.16]  or three instead of 10 because that's clearly not desirable gaming behavior here all right well let's
+[7019.16 - 7023.40]  go ahead and do this let's put them all together just as your former classmate did when submitting
+[7023.40 - 7028.20]  this actual homework the game will conclude hopefully in an amazing climax where you've won the game
+[7028.20 - 7033.88]  so we need someone ideally with really good hand i coordination to play this final game here yeah
+[7033.88 - 7037.72]  your hand went up first I think okay come on up big round of applause because this is a lot of pressure
+[7038.20 - 7039.72]  to end
+[7044.20 - 7049.96]  all right so if you win the game cake will be served if you don't win the game there will be no cake
+[7051.24 - 7057.64]  okay but introduce yourself in the meantime hi i'm Jenny Pan freshman at Hollis and i'm actually a
+[7057.64 - 7063.96]  CS major concentration nice to meet you head to the keyboard here this now is the combination of all
+[7063.96 - 7069.00]  of those building blocks and even more aka hibe's hardest game you will be in control just as
+[7069.00 - 7073.00]  I would of the harbored crest and the goal is to make it to the exit which is this gentleman on the
+[7073.00 - 7077.40]  right here and you'll see there's multiple levels where each level gets a little harder all right
+[7086.36 - 7087.00]  very good
+[7087.00 - 7093.72]  okay touch this nicely done so the loop has been added for Yale
+[7096.92 - 7098.12]  good two yails now
+[7105.16 - 7106.68]  all right three yails now
+[7110.36 - 7110.68]  nice
+[7113.88 - 7114.76]  here comes my team
+[7117.72 - 7124.60]  look at my eyes very good yeah two MITs
+[7137.24 - 7138.36]  nice yes
+[7147.24 - 7156.68]  yes yes now Princeton
+[7160.68 - 7161.48]  another Princeton
+[7169.56 - 7170.68]  second to last level
+[7177.80 - 7179.00]  okay
+[7180.68 - 7182.36]  yes last level
+[7201.96 - 7203.56]  so close keep going keep going
+[7207.16 - 7210.44]  yes
+[7216.12 - 7220.20]  all right this is CS 15 cake is now served
+[7237.16 - 7240.68]  really
+[7247.72 - 7249.48]  we
